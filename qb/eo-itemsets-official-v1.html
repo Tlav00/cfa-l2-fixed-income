@@ -1,0 +1,611 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="color-scheme" content="light">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Embedded Options item sets</title>
+<meta name="claude:search" content="CFA Level II Fixed Income: Valuation and Analysis of Bonds with Embedded Options QBank in the official Level II item-set layout: vignettes with exhibits, four three-option questions each, answers only after you submit.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Carlito:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light;--bg:light-dark(#ffffff,#141516);--ink:light-dark(#111111,#ececec);--mut:light-dark(#595959,#a9a9a9);--rule:light-dark(#1a1a1a,#cfcfcf);--line:light-dark(#9c9c9c,#575757);--pick:light-dark(#eef2f7,#222a33);--pickb:light-dark(#2b4c7e,#8fb3e8);--ok:light-dark(#0c6b3a,#72d39e);--okbg:light-dark(#e7f4ec,#15301f);--no:light-dark(#a3271c,#ff9b8f);--nobg:light-dark(#fbebe9,#3a1c19)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:light}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:70px}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.5 Calibri,Carlito,"Segoe UI",Arial,sans-serif;overflow-x:clip}
+body.noscroll{overflow:hidden}
+.band{padding-block:clamp(22px,3vw,40px);padding-left:max(5vw,16px,env(safe-area-inset-left,0px));padding-right:max(5vw,16px,env(safe-area-inset-right,0px))}
+.w{max-width:1240px;margin:0 auto}.doc{max-width:860px;margin:0 auto}
+h1,h2,h3{line-height:1.15;margin:0}
+button{font:inherit;color:inherit;cursor:pointer}
+:focus-visible{outline:3px solid var(--pickb);outline-offset:2px}
+.scroll{overflow-x:auto}.m{color:var(--mut)}
+[hidden]{display:none!important}
+mark.hl{background:light-dark(#ffe27a,#6a5412);color:inherit;border-radius:2px;padding:0 1px;cursor:pointer;-webkit-box-decoration-break:clone;box-decoration-break:clone}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+
+<style>
+.hd{padding-bottom:10px}
+.hd h1{font-size:clamp(26px,3.6vw,36px);font-weight:700;text-align:center;line-height:1.2}
+.rule{border:0;border-top:1.5px solid var(--rule);margin:14px 0 18px}
+.facts{display:flex;flex-wrap:wrap;justify-content:center;gap:4px 22px;color:var(--mut);margin:0 0 14px;padding:0;list-style:none}
+.how p{margin:0 0 8px}
+.bar{position:sticky;top:0;z-index:30;background:var(--bg);border-block:1px solid var(--line)}
+.barin{display:flex;align-items:center;gap:10px;padding:6px max(5vw,16px)}
+#prog{flex:1 1 auto;font-weight:700;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+#timerbtn,.go{flex:none}
+@media(max-width:600px){#timerbtn,.go{padding:6px 12px;font-size:15px}}
+#timerbtn{background:none;border:1px solid var(--line);border-radius:999px;padding:8px 16px;min-height:44px}
+#timerbtn.on{border-color:var(--pickb);color:var(--pickb);font-variant-numeric:tabular-nums}
+#timerbtn.over{border-color:var(--no);color:var(--no)}
+@media(max-width:600px){.barin:has(#treset:not([hidden])) .aw{display:none}}
+#timerbtn .ti{display:none;vertical-align:-1px;margin-right:8px}#timerbtn.on .ti{display:inline-block;width:9px;height:12px;border-left:3px solid currentColor;border-right:3px solid currentColor}#timerbtn.paused{border-color:var(--pickb);color:var(--pickb);background:var(--pick);font-variant-numeric:tabular-nums}#timerbtn.paused .ti{display:inline-block;width:0;height:0;border-top:6px solid transparent;border-bottom:6px solid transparent;border-left:10px solid currentColor}#treset{flex:none;background:none;border:0;color:var(--mut);text-decoration:underline;padding:8px 4px;min-height:44px;font:inherit}@media(max-width:600px){#timerbtn .lw,#timerbtn .pw{display:none}#treset{padding:8px 2px}}
+.go{display:inline-flex;align-items:center;min-height:44px;padding:0 16px;border-radius:999px;background:var(--ink);color:var(--bg);text-decoration:none;font-weight:700}
+</style>
+<header class="band hd"><div class="doc">
+<h1>CFA Level II Practice<br>Item-Set Questions</h1>
+<hr class="rule">
+<ul class="facts"><li>Fixed Income: Valuation and Analysis of Bonds with Embedded Options</li><li>5 item sets</li><li>20 questions</li><li>60 minutes at exam pace</li></ul>
+<div class="how">
+<p>Read each vignette, then choose A, B or C for every question. Nothing is marked until you submit at the end, and your answers stay in this browser until then.</p>
+<p class="m">To highlight, select words in a vignette, exhibit or question and tap <b>Highlight</b>; tap a highlight to remove it. On a wide screen the vignette stays beside its questions. On a phone, tap <b>Vignette</b> at the bottom of the screen to read it again.</p>
+</div>
+</div></header>
+<div class="bar"><div class="barin"><span id="prog" aria-live="polite">Answered 0 of 20</span><button type="button" id="timerbtn" title="Start a 60-minute timer"><span class="ti" aria-hidden="true"></span><span id="tt">Start timer</span></button><button type="button" id="treset" hidden>Reset</button><a class="go" id="golink" href="#submit">Submit</a></div></div>
+
+<style>
+.set{border-bottom:1px solid var(--line)}
+.setlbl{font-size:15px;font-weight:700;color:var(--mut);margin:0 0 12px}
+.topic{color:var(--mut);font-size:15.5px;line-height:1.35;margin:0 0 18px}
+.vig p{margin:0 0 14px}.vig ul{margin:0 0 14px;padding-left:1.4em}.vig li{margin:0 0 5px}
+.ex{margin:4px 0 20px}
+.ex figcaption{text-align:center;margin:0 0 6px}.ex figcaption b{display:block}
+.ex table{border-collapse:collapse;width:100%;font-size:15.5px}
+.ex th,.ex td{border:1px solid var(--line);padding:5px 8px;text-align:left;vertical-align:top}
+.ex th{font-weight:700}.ex .n{text-align:right;white-space:nowrap}.ex th.n{white-space:normal}.ex .tot td{font-weight:700}
+.qrule{border:0;border-top:1.5px solid var(--rule);margin:4px 0 22px}
+.q{margin:0 0 28px}
+.stem{margin:0 0 10px}.qn{font-weight:700;margin-right:6px}
+.opts{display:grid;gap:6px;margin-left:clamp(0px,2vw,22px)}
+.opt{display:flex;gap:10px;align-items:flex-start;padding:9px 12px;border:1px solid transparent;border-radius:8px;min-height:44px;cursor:pointer}
+.opt:hover{background:var(--pick)}
+.opt input{margin:4px 0 0;width:18px;height:18px;flex:none;accent-color:var(--pickb)}
+.opt .L{font-weight:700;flex:none;width:1.5em}
+.opt.picked{background:var(--pick);border-color:var(--pickb)}
+.locked .opt{cursor:default}.locked .opt:hover{background:none}
+.locked .opt.picked{background:var(--pick)}
+.opt.is-ans{background:var(--okbg)!important;border-color:var(--ok)}
+.opt.is-wrong{background:var(--nobg)!important;border-color:var(--no)}
+.mk{margin:8px 0 0 clamp(0px,2vw,22px);font-weight:700}.mk.ok{color:var(--ok)}.mk.no{color:var(--no)}
+.casefab{position:fixed;z-index:40;right:max(16px,env(safe-area-inset-right,0px));bottom:max(16px,env(safe-area-inset-bottom,0px));background:var(--ink);color:var(--bg);border:0;border-radius:999px;padding:12px 20px;min-height:48px;font-weight:700;box-shadow:0 4px 16px rgba(0,0,0,.25)}
+@media(min-width:1080px){.sgrid{display:grid;grid-template-columns:minmax(0,1.08fr) minmax(0,1fr);align-items:start}.ccol{position:sticky;top:64px;max-height:calc(100vh - 80px);overflow:auto;padding-right:28px}.qcol{border-left:1.5px solid var(--rule);padding-left:28px}.qrule{display:none}.casefab{display:none!important}}
+@media(max-width:600px){.ex table{font-size:14px}.ex th,.ex td{padding:4px 6px}}
+</style>
+
+<section class="band set" id="set-1" data-set="1"><div class="w">
+<h2 class="setlbl">Item set 1 of 5</h2>
+<div class="sgrid"><div class="ccol" id="ccol-1"><div class="cin" id="cin-1">
+<p class="topic">TOPIC: FIXED INCOME<br>TOTAL POINT VALUE OF THIS QUESTION SET IS 12 POINTS</p><div class="vig">
+<p data-hl data-hll="Item set 1 vignette" id="hb-1-c0">Isaac Mensah, a treasury analyst at Corfe Building Society, is valuing a 3-year, 2.6% annual-coupon bond issued by Wenlock Rail. The bond is putable at 100 at the end of years 1 and 2. Coupons are paid before any exercise decision.</p><figure class="ex" data-hl data-hll="Item set 1, Exhibit 1" id="hb-1-x0"><figcaption><b>Exhibit 1</b>Calibrated binomial tree (one-year rates)</figcaption><div class="scroll"><table><thead><tr><th>Year 0</th><th>Year 1</th><th>Year 2</th></tr></thead><tbody><tr><td></td><td></td><td class="n">5.0436%</td></tr><tr><td></td><td class="n">3.3811%</td><td></td></tr><tr><td class="n">1.8000%</td><td></td><td class="n">3.6624%</td></tr><tr><td></td><td class="n">2.4552%</td><td></td></tr><tr><td></td><td></td><td class="n">2.6594%</td></tr></tbody></table></div></figure><p data-hl data-hll="Item set 1 vignette" id="hb-1-c1">Mensah uses the binomial tree in Exhibit 1, calibrated to the government par curve with an interest rate volatility of 16%. An otherwise identical option-free bond is worth 99.43.</p><p data-hl data-hll="Item set 1 vignette" id="hb-1-c2">Mensah later notes two points for his manager. Statement 1: If he had used a volatility of 10% instead of 16%, the putable bond would be worth less, because the put would be worth less. Statement 2: A parallel upward shift in the yield curve would increase the value of the put.</p>
+</div></div></div><div class="qcol" id="qcol-1"><hr class="qrule">
+<div class="q" id="q-1" data-n="1" data-set="1">
+<p class="stem" data-hl data-hll="Question 1" id="hb-1-s1"><span class="qn">1.</span>The value of the putable bond at the year-2 node with the highest rate is closest to:</p>
+<div class="opts" role="radiogroup" aria-labelledby="hb-1-s1"><label class="opt" id="o-1-0"><input type="radio" name="q1" id="r1a" value="0"><span class="L">A.</span><span class="ot">97.67</span></label><label class="opt" id="o-1-1"><input type="radio" name="q1" id="r1b" value="1"><span class="L">B.</span><span class="ot">100.00</span></label><label class="opt" id="o-1-2"><input type="radio" name="q1" id="r1c" value="2"><span class="L">C.</span><span class="ot">102.60</span></label></div>
+<p class="mk" id="mk-1" hidden></p></div>
+<div class="q" id="q-2" data-n="2" data-set="1">
+<p class="stem" data-hl data-hll="Question 2" id="hb-1-s2"><span class="qn">2.</span>The value of the putable bond at the lower year-1 node is closest to:</p>
+<div class="opts" role="radiogroup" aria-labelledby="hb-1-s2"><label class="opt" id="o-2-0"><input type="radio" name="q2" id="r2a" value="0"><span class="L">A.</span><span class="ot">99.61</span></label><label class="opt" id="o-2-1"><input type="radio" name="q2" id="r2b" value="1"><span class="L">B.</span><span class="ot">100.14</span></label><label class="opt" id="o-2-2"><input type="radio" name="q2" id="r2c" value="2"><span class="L">C.</span><span class="ot">100.00</span></label></div>
+<p class="mk" id="mk-2" hidden></p></div>
+<div class="q" id="q-3" data-n="3" data-set="1">
+<p class="stem" data-hl data-hll="Question 3" id="hb-1-s3"><span class="qn">3.</span>Using your answers to the previous questions, the value of the putable bond today is closest to:</p>
+<div class="opts" role="radiogroup" aria-labelledby="hb-1-s3"><label class="opt" id="o-3-0"><input type="radio" name="q3" id="r3a" value="0"><span class="L">A.</span><span class="ot">100.86</span></label><label class="opt" id="o-3-1"><input type="radio" name="q3" id="r3b" value="1"><span class="L">B.</span><span class="ot">100.48</span></label><label class="opt" id="o-3-2"><input type="radio" name="q3" id="r3c" value="2"><span class="L">C.</span><span class="ot">99.43</span></label></div>
+<p class="mk" id="mk-3" hidden></p></div>
+<div class="q" id="q-4" data-n="4" data-set="1">
+<p class="stem" data-hl data-hll="Question 4" id="hb-1-s4"><span class="qn">4.</span>Which of Mensah's statements is correct?</p>
+<div class="opts" role="radiogroup" aria-labelledby="hb-1-s4"><label class="opt" id="o-4-0"><input type="radio" name="q4" id="r4a" value="0"><span class="L">A.</span><span class="ot">Statement 1 only</span></label><label class="opt" id="o-4-1"><input type="radio" name="q4" id="r4b" value="1"><span class="L">B.</span><span class="ot">Statement 2 only</span></label><label class="opt" id="o-4-2"><input type="radio" name="q4" id="r4c" value="2"><span class="L">C.</span><span class="ot">Both statements</span></label></div>
+<p class="mk" id="mk-4" hidden></p></div>
+</div></div></div></section>
+<section class="band set" id="set-2" data-set="2"><div class="w">
+<h2 class="setlbl">Item set 2 of 5</h2>
+<div class="sgrid"><div class="ccol" id="ccol-2"><div class="cin" id="cin-2">
+<p class="topic">TOPIC: FIXED INCOME<br>TOTAL POINT VALUE OF THIS QUESTION SET IS 12 POINTS</p><div class="vig">
+<p data-hl data-hll="Item set 2 vignette" id="hb-2-c0">Grace Achebe, a credit analyst at Dorrington Capital, is looking at a 2-year, 3.5% annual-coupon bond issued by Lydney Ports. The bond is callable at 100 at the end of year 1.</p><figure class="ex" data-hl data-hll="Item set 2, Exhibit 1" id="hb-2-x0"><figcaption><b>Exhibit 1</b>Binomial tree (one-year rates)</figcaption><div class="scroll"><table><thead><tr><th>Year 0</th><th>Year 1</th></tr></thead><tbody><tr><td></td><td class="n">3.4000%</td></tr><tr><td class="n">2.3000%</td><td></td></tr><tr><td></td><td class="n">2.6000%</td></tr></tbody></table></div></figure><p data-hl data-hll="Item set 2 vignette" id="hb-2-c1">Achebe uses the two-year binomial tree in Exhibit 1. Bonds from issuers like Lydney Ports, with similar credit risk and liquidity, trade at an option-adjusted spread (OAS) of 40 bp. The Lydney Ports bond trades at 100.90.</p><p data-hl data-hll="Item set 2 vignette" id="hb-2-c2">Achebe's colleague thinks the true interest rate volatility is higher than the volatility built into Exhibit 1.</p>
+</div></div></div><div class="qcol" id="qcol-2"><hr class="qrule">
+<div class="q" id="q-5" data-n="5" data-set="2">
+<p class="stem" data-hl data-hll="Question 5" id="hb-2-s5"><span class="qn">5.</span>The interest rate volatility in Exhibit 1 is closest to:</p>
+<div class="opts" role="radiogroup" aria-labelledby="hb-2-s5"><label class="opt" id="o-5-0"><input type="radio" name="q5" id="r5a" value="0"><span class="L">A.</span><span class="ot">13.41%</span></label><label class="opt" id="o-5-1"><input type="radio" name="q5" id="r5b" value="1"><span class="L">B.</span><span class="ot">26.83%</span></label><label class="opt" id="o-5-2"><input type="radio" name="q5" id="r5c" value="2"><span class="L">C.</span><span class="ot">6.71%</span></label></div>
+<p class="mk" id="mk-5" hidden></p></div>
+<div class="q" id="q-6" data-n="6" data-set="2">
+<p class="stem" data-hl data-hll="Question 6" id="hb-2-s6"><span class="qn">6.</span>Using an OAS of 40 bp, the value of the Lydney Ports bond is closest to:</p>
+<div class="opts" role="radiogroup" aria-labelledby="hb-2-s6"><label class="opt" id="o-6-0"><input type="radio" name="q6" id="r6a" value="0"><span class="L">A.</span><span class="ot">101.17</span></label><label class="opt" id="o-6-1"><input type="radio" name="q6" id="r6b" value="1"><span class="L">B.</span><span class="ot">100.87</span></label><label class="opt" id="o-6-2"><input type="radio" name="q6" id="r6c" value="2"><span class="L">C.</span><span class="ot">100.64</span></label></div>
+<p class="mk" id="mk-6" hidden></p></div>
+<div class="q" id="q-7" data-n="7" data-set="2">
+<p class="stem" data-hl data-hll="Question 7" id="hb-2-s7"><span class="qn">7.</span>Based on your answer to the previous question, the Lydney Ports bond is most likely:</p>
+<div class="opts" role="radiogroup" aria-labelledby="hb-2-s7"><label class="opt" id="o-7-0"><input type="radio" name="q7" id="r7a" value="0"><span class="L">A.</span><span class="ot">cheap, because its OAS is above 40 bp</span></label><label class="opt" id="o-7-1"><input type="radio" name="q7" id="r7b" value="1"><span class="L">B.</span><span class="ot">rich, because its OAS is below 40 bp</span></label><label class="opt" id="o-7-2"><input type="radio" name="q7" id="r7c" value="2"><span class="L">C.</span><span class="ot">fairly priced, because its OAS equals 40 bp</span></label></div>
+<p class="mk" id="mk-7" hidden></p></div>
+<div class="q" id="q-8" data-n="8" data-set="2">
+<p class="stem" data-hl data-hll="Question 8" id="hb-2-s8"><span class="qn">8.</span>If Achebe's colleague is right about volatility, an OAS for the Lydney Ports bond computed from the tree in Exhibit 1 would most likely be:</p>
+<div class="opts" role="radiogroup" aria-labelledby="hb-2-s8"><label class="opt" id="o-8-0"><input type="radio" name="q8" id="r8a" value="0"><span class="L">A.</span><span class="ot">too high, so the bond would look cheaper than it really is</span></label><label class="opt" id="o-8-1"><input type="radio" name="q8" id="r8b" value="1"><span class="L">B.</span><span class="ot">too low, so the bond would look richer than it really is</span></label><label class="opt" id="o-8-2"><input type="radio" name="q8" id="r8c" value="2"><span class="L">C.</span><span class="ot">unaffected, because the OAS does not depend on volatility</span></label></div>
+<p class="mk" id="mk-8" hidden></p></div>
+</div></div></div></section>
+<section class="band set" id="set-3" data-set="3"><div class="w">
+<h2 class="setlbl">Item set 3 of 5</h2>
+<div class="sgrid"><div class="ccol" id="ccol-3"><div class="cin" id="cin-3">
+<p class="topic">TOPIC: FIXED INCOME<br>TOTAL POINT VALUE OF THIS QUESTION SET IS 12 POINTS</p><div class="vig">
+<p data-hl data-hll="Item set 3 vignette" id="hb-3-c0">Tom Ashcroft, a portfolio manager at Ludlow Mutual, is comparing three 3-year floating-rate bonds issued by Bude Energy. Each pays, at the end of every year, the one-year rate set at the start of that year, on a face value of 100.</p><figure class="ex" data-hl data-hll="Item set 3, Exhibit 1" id="hb-3-x0"><figcaption><b>Exhibit 1</b>Calibrated binomial tree (one-year rates)</figcaption><div class="scroll"><table><thead><tr><th>Year 0</th><th>Year 1</th><th>Year 2</th></tr></thead><tbody><tr><td></td><td></td><td class="n">5.1294%</td></tr><tr><td></td><td class="n">3.6656%</td><td></td></tr><tr><td class="n">2.2000%</td><td></td><td class="n">3.8767%</td></tr><tr><td></td><td class="n">2.7704%</td><td></td></tr><tr><td></td><td></td><td class="n">2.9299%</td></tr></tbody></table></div></figure><p data-hl data-hll="Item set 3 vignette" id="hb-3-c1">Bond F1 has a cap of 3.5% and is worth 99.38. Bond F2 has a floor of 3.0%. Bond F3 has both the 3.5% cap and the 3.0% floor. Ashcroft uses the binomial tree in Exhibit 1.</p><p data-hl data-hll="Item set 3 vignette" id="hb-3-c2">Ashcroft tells a client: Statement 1: The floor in Bond F2 is an option held by the investor, so it adds to the bond's value. Statement 2: If interest rate volatility rises, Bond F2 will lose value.</p>
+</div></div></div><div class="qcol" id="qcol-3"><hr class="qrule">
+<div class="q" id="q-9" data-n="9" data-set="3">
+<p class="stem" data-hl data-hll="Question 9" id="hb-3-s9"><span class="qn">9.</span>The value of Bond F2 at the year-2 node with the lowest rate is closest to:</p>
+<div class="opts" role="radiogroup" aria-labelledby="hb-3-s9"><label class="opt" id="o-9-0"><input type="radio" name="q9" id="r9a" value="0"><span class="L">A.</span><span class="ot">100.00</span></label><label class="opt" id="o-9-1"><input type="radio" name="q9" id="r9b" value="1"><span class="L">B.</span><span class="ot">100.07</span></label><label class="opt" id="o-9-2"><input type="radio" name="q9" id="r9c" value="2"><span class="L">C.</span><span class="ot">103.00</span></label></div>
+<p class="mk" id="mk-9" hidden></p></div>
+<div class="q" id="q-10" data-n="10" data-set="3">
+<p class="stem" data-hl data-hll="Question 10" id="hb-3-s10"><span class="qn">10.</span>The value of Bond F2 today is closest to:</p>
+<div class="opts" role="radiogroup" aria-labelledby="hb-3-s10"><label class="opt" id="o-10-0"><input type="radio" name="q10" id="r10a" value="0"><span class="L">A.</span><span class="ot">100.13</span></label><label class="opt" id="o-10-1"><input type="radio" name="q10" id="r10b" value="1"><span class="L">B.</span><span class="ot">100.00</span></label><label class="opt" id="o-10-2"><input type="radio" name="q10" id="r10c" value="2"><span class="L">C.</span><span class="ot">100.91</span></label></div>
+<p class="mk" id="mk-10" hidden></p></div>
+<div class="q" id="q-11" data-n="11" data-set="3">
+<p class="stem" data-hl data-hll="Question 11" id="hb-3-s11"><span class="qn">11.</span>Using your answer to the previous question, the value of Bond F3 is closest to:</p>
+<div class="opts" role="radiogroup" aria-labelledby="hb-3-s11"><label class="opt" id="o-11-0"><input type="radio" name="q11" id="r11a" value="0"><span class="L">A.</span><span class="ot">101.52</span></label><label class="opt" id="o-11-1"><input type="radio" name="q11" id="r11b" value="1"><span class="L">B.</span><span class="ot">100.29</span></label><label class="opt" id="o-11-2"><input type="radio" name="q11" id="r11c" value="2"><span class="L">C.</span><span class="ot">99.38</span></label></div>
+<p class="mk" id="mk-11" hidden></p></div>
+<div class="q" id="q-12" data-n="12" data-set="3">
+<p class="stem" data-hl data-hll="Question 12" id="hb-3-s12"><span class="qn">12.</span>Which of Ashcroft's statements is correct?</p>
+<div class="opts" role="radiogroup" aria-labelledby="hb-3-s12"><label class="opt" id="o-12-0"><input type="radio" name="q12" id="r12a" value="0"><span class="L">A.</span><span class="ot">Statement 1 only</span></label><label class="opt" id="o-12-1"><input type="radio" name="q12" id="r12b" value="1"><span class="L">B.</span><span class="ot">Statement 2 only</span></label><label class="opt" id="o-12-2"><input type="radio" name="q12" id="r12c" value="2"><span class="L">C.</span><span class="ot">Both statements</span></label></div>
+<p class="mk" id="mk-12" hidden></p></div>
+</div></div></div></section>
+<section class="band set" id="set-4" data-set="4"><div class="w">
+<h2 class="setlbl">Item set 4 of 5</h2>
+<div class="sgrid"><div class="ccol" id="ccol-4"><div class="cin" id="cin-4">
+<p class="topic">TOPIC: FIXED INCOME<br>TOTAL POINT VALUE OF THIS QUESTION SET IS 12 POINTS</p><div class="vig">
+<p data-hl data-hll="Item set 4 vignette" id="hb-4-c0">Sara Novak, at Whitby Asset Management, is measuring the interest rate risk of three 5-year bonds issued by Hexworthy Grid. Bond W1 has a 4.25% coupon and is callable at 100 at the end of years 2, 3 and 4. Bond W2 is an otherwise identical option-free 4.25% bond, with an effective duration of 4.51 and an effective convexity of 25.8. Bond W3 has a 2.75% coupon and is putable at 100 at the end of year 3.</p><figure class="ex" data-hl data-hll="Item set 4, Exhibit 1" id="hb-4-x0"><figcaption><b>Exhibit 1</b>Bond W1 values per 100 of par</figcaption><div class="scroll"><table><thead><tr><th>Par curve</th><th>Value</th></tr></thead><tbody><tr><td>Down 30 bp</td><td class="n">103.3181</td></tr><tr><td>Unchanged</td><td class="n">102.4731</td></tr><tr><td>Up 30 bp</td><td class="n">101.3700</td></tr></tbody></table></div></figure><figure class="ex" data-hl data-hll="Item set 4, Exhibit 2" id="hb-4-x1"><figcaption><b>Exhibit 2</b>Bond W3 key rate durations</figcaption><div class="scroll"><table><thead><tr><th>Key rate</th><th>1 year</th><th>2 years</th><th>3 years</th><th>4 years</th><th>5 years</th></tr></thead><tbody><tr><td>Duration</td><td class="n">0.00</td><td class="n">0.00</td><td class="n">2.65</td><td class="n">0.00</td><td class="n">0.32</td></tr></tbody></table></div></figure><p data-hl data-hll="Item set 4 vignette" id="hb-4-c1">Novak shifts the government par curve by 30 bp up and down, rebuilds the tree and revalues Bond W1. Her results are in Exhibit 1. Exhibit 2 shows key rate durations for Bond W3.</p><p data-hl data-hll="Item set 4 vignette" id="hb-4-c2">Novak writes two statements. Statement 1: Bond W1's one-sided up-duration is greater than its one-sided down-duration. Statement 2: Because Bond W3 is putable, its effective convexity is negative.</p>
+</div></div></div><div class="qcol" id="qcol-4"><hr class="qrule">
+<div class="q" id="q-13" data-n="13" data-set="4">
+<p class="stem" data-hl data-hll="Question 13" id="hb-4-s13"><span class="qn">13.</span>Bond W1's effective duration is closest to:</p>
+<div class="opts" role="radiogroup" aria-labelledby="hb-4-s13"><label class="opt" id="o-13-0"><input type="radio" name="q13" id="r13a" value="0"><span class="L">A.</span><span class="ot">6.34</span></label><label class="opt" id="o-13-1"><input type="radio" name="q13" id="r13b" value="1"><span class="L">B.</span><span class="ot">4.51</span></label><label class="opt" id="o-13-2"><input type="radio" name="q13" id="r13c" value="2"><span class="L">C.</span><span class="ot">3.17</span></label></div>
+<p class="mk" id="mk-13" hidden></p></div>
+<div class="q" id="q-14" data-n="14" data-set="4">
+<p class="stem" data-hl data-hll="Question 14" id="hb-4-s14"><span class="qn">14.</span>Bond W1's effective convexity is closest to:</p>
+<div class="opts" role="radiogroup" aria-labelledby="hb-4-s14"><label class="opt" id="o-14-0"><input type="radio" name="q14" id="r14a" value="0"><span class="L">A.</span><span class="ot">−0.84</span></label><label class="opt" id="o-14-1"><input type="radio" name="q14" id="r14b" value="1"><span class="L">B.</span><span class="ot">25.8</span></label><label class="opt" id="o-14-2"><input type="radio" name="q14" id="r14c" value="2"><span class="L">C.</span><span class="ot">−279.9</span></label></div>
+<p class="mk" id="mk-14" hidden></p></div>
+<div class="q" id="q-15" data-n="15" data-set="4">
+<p class="stem" data-hl data-hll="Question 15" id="hb-4-s15"><span class="qn">15.</span>Which of Novak's statements is correct?</p>
+<div class="opts" role="radiogroup" aria-labelledby="hb-4-s15"><label class="opt" id="o-15-0"><input type="radio" name="q15" id="r15a" value="0"><span class="L">A.</span><span class="ot">Statement 1 only</span></label><label class="opt" id="o-15-1"><input type="radio" name="q15" id="r15b" value="1"><span class="L">B.</span><span class="ot">Statement 2 only</span></label><label class="opt" id="o-15-2"><input type="radio" name="q15" id="r15c" value="2"><span class="L">C.</span><span class="ot">Both statements</span></label></div>
+<p class="mk" id="mk-15" hidden></p></div>
+<div class="q" id="q-16" data-n="16" data-set="4">
+<p class="stem" data-hl data-hll="Question 16" id="hb-4-s16"><span class="qn">16.</span>Exhibit 2 most likely shows that Bond W3:</p>
+<div class="opts" role="radiogroup" aria-labelledby="hb-4-s16"><label class="opt" id="o-16-0"><input type="radio" name="q16" id="r16a" value="0"><span class="L">A.</span><span class="ot">is likely to be put at year 3, so it trades much like a 3-year bond</span></label><label class="opt" id="o-16-1"><input type="radio" name="q16" id="r16b" value="1"><span class="L">B.</span><span class="ot">is unlikely to be put, so it trades much like a 5-year bond</span></label><label class="opt" id="o-16-2"><input type="radio" name="q16" id="r16c" value="2"><span class="L">C.</span><span class="ot">is most sensitive to the 5-year rate</span></label></div>
+<p class="mk" id="mk-16" hidden></p></div>
+</div></div></div></section>
+<section class="band set" id="set-5" data-set="5"><div class="w">
+<h2 class="setlbl">Item set 5 of 5</h2>
+<div class="sgrid"><div class="ccol" id="ccol-5"><div class="cin" id="cin-5">
+<p class="topic">TOPIC: FIXED INCOME<br>TOTAL POINT VALUE OF THIS QUESTION SET IS 12 POINTS</p><div class="vig">
+<p data-hl data-hll="Item set 5 vignette" id="hb-5-c0">Leah Brightwell, an analyst at Kelvedon Partners, is studying a convertible bond issued by Tenby Semiconductors. Details are in Exhibit 1. The bond is callable by Tenby at 1,050 from the end of year 3. It has no put.</p><figure class="ex" data-hl data-hll="Item set 5, Exhibit 1" id="hb-5-x0"><figcaption><b>Exhibit 1</b>Tenby Semiconductors convertible bond</figcaption><div class="scroll"><table><thead><tr><th>Item</th><th>Value</th></tr></thead><tbody><tr><td>Par value</td><td class="n">1,000</td></tr><tr><td>Conversion price</td><td class="n">40.00</td></tr><tr><td>Share price</td><td class="n">33.60</td></tr><tr><td>Convertible bond price</td><td class="n">965</td></tr><tr><td>Value of an otherwise identical straight bond</td><td class="n">910</td></tr></tbody></table></div></figure><p data-hl data-hll="Item set 5 vignette" id="hb-5-c1">Brightwell writes two statements. Statement 1: Because the bond is callable, its value equals the value of a straight bond, plus the value of a call option on Tenby's shares, minus the value of Tenby's call option on the bond. Statement 2: If Tenby's shares rose to 45.00 and Tenby called the bond at 1,050, a holder would most likely accept the 1,050 in cash.</p>
+</div></div></div><div class="qcol" id="qcol-5"><hr class="qrule">
+<div class="q" id="q-17" data-n="17" data-set="5">
+<p class="stem" data-hl data-hll="Question 17" id="hb-5-s17"><span class="qn">17.</span>The market conversion premium ratio is closest to:</p>
+<div class="opts" role="radiogroup" aria-labelledby="hb-5-s17"><label class="opt" id="o-17-0"><input type="radio" name="q17" id="r17a" value="0"><span class="L">A.</span><span class="ot">19.05%</span></label><label class="opt" id="o-17-1"><input type="radio" name="q17" id="r17b" value="1"><span class="L">B.</span><span class="ot">14.88%</span></label><label class="opt" id="o-17-2"><input type="radio" name="q17" id="r17c" value="2"><span class="L">C.</span><span class="ot">12.95%</span></label></div>
+<p class="mk" id="mk-17" hidden></p></div>
+<div class="q" id="q-18" data-n="18" data-set="5">
+<p class="stem" data-hl data-hll="Question 18" id="hb-5-s18"><span class="qn">18.</span>The premium over straight value is closest to:</p>
+<div class="opts" role="radiogroup" aria-labelledby="hb-5-s18"><label class="opt" id="o-18-0"><input type="radio" name="q18" id="r18a" value="0"><span class="L">A.</span><span class="ot">5.70%</span></label><label class="opt" id="o-18-1"><input type="radio" name="q18" id="r18b" value="1"><span class="L">B.</span><span class="ot">14.88%</span></label><label class="opt" id="o-18-2"><input type="radio" name="q18" id="r18c" value="2"><span class="L">C.</span><span class="ot">6.04%</span></label></div>
+<p class="mk" id="mk-18" hidden></p></div>
+<div class="q" id="q-19" data-n="19" data-set="5">
+<p class="stem" data-hl data-hll="Question 19" id="hb-5-s19"><span class="qn">19.</span>If Tenby's share price fell by 20%, the convertible bond's price would most likely:</p>
+<div class="opts" role="radiogroup" aria-labelledby="hb-5-s19"><label class="opt" id="o-19-0"><input type="radio" name="q19" id="r19a" value="0"><span class="L">A.</span><span class="ot">fall by about 20%, in line with the shares</span></label><label class="opt" id="o-19-1"><input type="radio" name="q19" id="r19b" value="1"><span class="L">B.</span><span class="ot">fall by much less than 20%, because its straight value limits the fall</span></label><label class="opt" id="o-19-2"><input type="radio" name="q19" id="r19c" value="2"><span class="L">C.</span><span class="ot">fall to its new conversion value of 672</span></label></div>
+<p class="mk" id="mk-19" hidden></p></div>
+<div class="q" id="q-20" data-n="20" data-set="5">
+<p class="stem" data-hl data-hll="Question 20" id="hb-5-s20"><span class="qn">20.</span>Which of Brightwell's statements is correct?</p>
+<div class="opts" role="radiogroup" aria-labelledby="hb-5-s20"><label class="opt" id="o-20-0"><input type="radio" name="q20" id="r20a" value="0"><span class="L">A.</span><span class="ot">Statement 1 only</span></label><label class="opt" id="o-20-1"><input type="radio" name="q20" id="r20b" value="1"><span class="L">B.</span><span class="ot">Statement 2 only</span></label><label class="opt" id="o-20-2"><input type="radio" name="q20" id="r20c" value="2"><span class="L">C.</span><span class="ot">Both statements</span></label></div>
+<p class="mk" id="mk-20" hidden></p></div>
+</div></div></div></section>
+<style>
+.subsec .doc{text-align:left}
+.sbtns{display:flex;flex-wrap:wrap;gap:12px;align-items:center;margin-top:14px}
+#submitbtn{background:var(--ink);color:var(--bg);border:0;border-radius:10px;padding:14px 26px;min-height:52px;font-weight:700;font-size:17px}
+#submitbtn.warn{background:var(--no);color:#fff}
+#restartbtn{background:none;border:1px solid var(--line);border-radius:999px;padding:10px 18px;min-height:44px;color:var(--mut)}
+</style>
+<section class="band subsec" id="submit"><div class="doc">
+<h2>End of test</h2>
+<p id="submitmsg">When you have answered all 20 questions, submit. Your score and the answers appear below once you do.</p>
+<div class="sbtns"><button type="button" id="submitbtn">Submit all answers</button><button type="button" id="restartbtn" hidden>Clear my answers and start again</button></div>
+</div></section>
+<style>
+#results{border-top:1.5px solid var(--rule)}
+#results h2{font-size:clamp(24px,3vw,30px);margin:0 0 12px}
+.score{display:flex;align-items:baseline;gap:14px;flex-wrap:wrap;margin:0 0 14px}
+.big{font-size:clamp(44px,7vw,60px);font-weight:700;line-height:1}
+.row{display:grid;grid-template-columns:minmax(0,1fr) minmax(70px,160px) 3em;gap:12px;align-items:center;margin:6px 0}
+.tr{height:10px;background:var(--pick);border-radius:999px;overflow:hidden}.fl{height:100%;background:var(--ok)}
+.kh{margin-top:34px!important}
+.ka{border-top:1px solid var(--line);padding:18px 0 8px}
+.ka p{margin:0 0 10px}
+.kopt{display:flex;gap:8px;margin:0 0 4px clamp(0px,2vw,22px)}
+.kopt .L{font-weight:700;flex:none;width:1.5em}
+.kopt.ok{color:var(--ok);font-weight:700}.kopt.no{color:var(--no)}
+.tag{font-size:13px;font-weight:700;border:1px solid currentColor;border-radius:999px;padding:0 8px;margin-left:8px;white-space:nowrap}
+.ans{margin-top:12px!important}
+.calc{border-collapse:collapse;margin:2px 0 12px;font-size:15.5px;width:100%;max-width:680px}
+.calc td{border:1px solid var(--line);padding:5px 10px;vertical-align:top}.calc td+td{text-align:right}
+.keys{font-size:15px}
+.copy{display:flex;flex-wrap:wrap;gap:12px;align-items:center;margin-top:26px}
+#copybtn{background:var(--ink);color:var(--bg);border:0;border-radius:999px;padding:12px 20px;min-height:48px;font-weight:700}
+#copytext{width:100%;margin-top:10px;padding:10px;font:14px/1.45 Consolas,ui-monospace,monospace;border:1px solid var(--line);border-radius:8px;background:var(--bg);color:var(--ink)}
+.hls{margin-top:26px}.hls ul{padding-left:20px}.hls li{margin:6px 0}
+.hltool{position:fixed;z-index:70;left:0;top:0}
+.hltool button{background:var(--ink);color:var(--bg);border:0;border-radius:999px;padding:10px 18px;min-height:44px;font-weight:700;box-shadow:0 4px 16px rgba(0,0,0,.25);white-space:nowrap}
+.shade{position:fixed;inset:0;z-index:60;background:rgba(0,0,0,.4)}
+.sheet{position:fixed;left:0;right:0;bottom:0;z-index:61;max-height:84vh;max-height:84dvh;display:flex;flex-direction:column;background:var(--bg);border-radius:16px 16px 0 0;box-shadow:0 -6px 24px rgba(0,0,0,.25)}
+.shhead{display:flex;justify-content:space-between;align-items:center;gap:12px;padding:10px 16px;border-bottom:1px solid var(--line)}
+.shhead p{margin:0;font-weight:700}
+#sheetx{background:none;border:1px solid var(--line);border-radius:999px;padding:8px 16px;min-height:44px}
+.shbody{overflow:auto;overscroll-behavior:contain;padding:14px 16px calc(20px + env(safe-area-inset-bottom,0px))}
+</style>
+<section class="band" id="results" hidden><div class="doc">
+<h2>Your results</h2>
+<p class="score"><span class="big" id="score"></span><span id="pct" class="m"></span></p>
+<div id="bysets"></div>
+<h2 class="kh">Answers to the item-set questions</h2>
+<div id="key"></div>
+<div class="copy"><button type="button" id="copybtn">Copy my results for Claude</button><span id="copymsg" class="m" aria-live="polite"></span></div>
+<textarea id="copytext" rows="9" hidden aria-label="Your results as text"></textarea>
+<div class="hls"><h3>Your highlights</h3><ul id="hllist"></ul></div>
+</div></section>
+<div class="hltool" id="hltool" hidden><button type="button" id="hlbtn">Highlight</button></div>
+<button type="button" class="casefab" id="casefab" hidden aria-haspopup="dialog">Vignette</button>
+<div class="shade" id="shade" hidden></div>
+<div class="sheet" id="sheet" role="dialog" aria-modal="true" aria-labelledby="sheett" hidden>
+<div class="shhead"><p id="sheett">Vignette</p><button type="button" id="sheetx">Close</button></div>
+<div class="shbody" id="shbody"></div>
+</div>
+
+<script>
+{
+
+const ENC = 'eyJ0aXRsZSI6ICJFbWJlZGRlZCBPcHRpb25zIGl0ZW0gc2V0cyIsICJzZXRzIjogW3sibmFtZSI6ICJDb3JmZSBCdWlsZGluZyBTb2NpZXR5IiwgInFzIjogWzEsIDIsIDMsIDRdfSwgeyJuYW1lIjogIkRvcnJpbmd0b24gQ2FwaXRhbCIsICJxcyI6IFs1LCA2LCA3LCA4XX0sIHsibmFtZSI6ICJMdWRsb3cgTXV0dWFsIiwgInFzIjogWzksIDEwLCAxMSwgMTJdfSwgeyJuYW1lIjogIldoaXRieSBBc3NldCBNYW5hZ2VtZW50IiwgInFzIjogWzEzLCAxNCwgMTUsIDE2XX0sIHsibmFtZSI6ICJLZWx2ZWRvbiBQYXJ0bmVycyIsICJxcyI6IFsxNywgMTgsIDE5LCAyMF19XSwgInFzIjogeyIxIjogeyJhbnMiOiAxLCAidGFnIjogIkxPUyA2IMK3IFZhbHVpbmcgaW4gYSB0cmVlOiBPbmUgbm9kZSwgd2l0aCBleGVyY2lzZSIsICJ0cmFwcyI6IFsicHV0IGlnbm9yZWQiLCAiIiwgIm5vdCBkaXNjb3VudGVkIl0sICJleHAiOiBbIkEgaXMgaW5jb3JyZWN0IGJlY2F1c2UgaXQgaWdub3JlcyB0aGUgcHV0OiA5Ny42NyBpcyB0aGUgdmFsdWUgaWYgdGhlIGludmVzdG9yIGhvbGRzIG9uLiIsICJCIGlzIGNvcnJlY3QgYmVjYXVzZSBpZiB0aGUgaW52ZXN0b3IgaG9sZHMgb24sIHRoZSBub2RlIGlzIHdvcnRoIDEwMi42IMO3IDEuMDUwNDM2ID0gOTcuNjczNy4gVGhhdCBpcyBiZWxvdyB0aGUgcHV0IHByaWNlLCBzbyB0aGUgaW52ZXN0b3IgcHV0cyB0aGUgYm9uZDogdGhlIG5vZGUgaXMgd29ydGggPGI+MTAwLjAwPC9iPi4iLCAiQyBpcyBpbmNvcnJlY3QgYmVjYXVzZSBpdCBsZWF2ZXMgdGhlIHllYXItMyBjYXNoIGZsb3cgdW5kaXNjb3VudGVkLiJdLCAiY2FsYyI6IFtdLCAia2V5cyI6ICJCQSBJSSBQbHVzOiAxMDIuNiBbw7ddIDEuMDUwNDM2IFs9XSDihpIgOTcuNjczNywgYmVsb3cgMTAwLCBzbyBwdXQifSwgIjIiOiB7ImFucyI6IDEsICJ0YWciOiAiTE9TIDYgwrcgVmFsdWluZyBpbiBhIHRyZWU6IE9uZSBub2RlLCB3aXRoIGV4ZXJjaXNlIiwgInRyYXBzIjogWyJwdXQgaWdub3JlZCBhdCB5ZWFyIDIiLCAiIiwgInB1dCB3aGVuIG5vdCB3b3J0aCBpdCJdLCAiZXhwIjogWyJBIGlzIGluY29ycmVjdCBiZWNhdXNlIGl0IHVzZXMgdGhlIHllYXItMiB2YWx1ZXMgd2l0aG91dCB0aGUgcHV0LiIsICJCIGlzIGNvcnJlY3QgYmVjYXVzZSBib3RoIHllYXItMiBub2RlcyBiZWxvdyBhcmUgd29ydGggMTAwIGFmdGVyIHRoZSBwdXQgKGhlbGQsIHRoZXkgd291bGQgYmUgOTguOTc1MSBhbmQgOTkuOTQyMSkuICgxMDAgKyAxMDApIMO3IDIgKyAyLjYgPSAxMDIuNjsgMTAyLjYgw7cgMS4wMjQ1NTIgPSA8Yj4xMDAuMTQ8L2I+LiBUaGF0IGlzIGFib3ZlIDEwMCwgc28gdGhlIGludmVzdG9yIGtlZXBzIHRoZSBib25kIGhlcmUuIiwgIkMgaXMgaW5jb3JyZWN0IGJlY2F1c2UgaXQgYXBwbGllcyB0aGUgcHV0IGFsdGhvdWdoIHRoZSBib25kIGlzIHdvcnRoIG1vcmUgdGhhbiAxMDAgaGVsZC4iXSwgImNhbGMiOiBbXSwgImtleXMiOiAiQkEgSUkgUGx1czogMTAwIFsrXSAxMDAgWz1dIFvDt10gMiBbK10gMi42IFs9XSBbw7ddIDEuMDI0NTUyIFs9XSDihpIgMTAwLjE0MTMifSwgIjMiOiB7ImFucyI6IDAsICJ0YWciOiAiTE9TIDYgwrcgVmFsdWluZyBpbiBhIHRyZWU6IFdob2xlIHRyZWUsIGNhbGxhYmxlIG9yIHB1dGFibGUiLCAidHJhcHMiOiBbIiIsICJ5ZWFyLTIgcHV0IG9ubHkiLCAic3RyYWlnaHQgdmFsdWUiXSwgImV4cCI6IFsiQSBpcyBjb3JyZWN0LiBVcHBlciB5ZWFyLTEgbm9kZTogaGVsZCwgaXQgaXMgd29ydGggOTkuMjQ0NCwgYmVsb3cgMTAwLCBzbyBpdCBpcyBwdXQ6IDEwMC4gVG9kYXk6ICgxMDAgKyAxMDAuMTQxMykgw7cgMiArIDIuNiA9IDEwMi42NzA3OyDDtyAxLjAxOCA9IDxiPjEwMC44NjwvYj4uIFRoZSBwdXQgaXMgd29ydGggMTAwLjg2IOKIkiA5OS40MyA9IDEuNDMuIiwgIkIgaXMgaW5jb3JyZWN0IGJlY2F1c2UgaXQgYXBwbGllcyB0aGUgcHV0IGF0IHllYXIgMiBvbmx5IGFuZCBtaXNzZXMgaXQgYXQgdGhlIHVwcGVyIHllYXItMSBub2RlLiIsICJDIGlzIGluY29ycmVjdCBiZWNhdXNlIGl0IHZhbHVlcyB0aGUgYm9uZCB3aXRob3V0IHRoZSBwdXQuIl0sICJjYWxjIjogW10sICJrZXlzIjogIkJBIElJIFBsdXM6IDEwMCBbK10gMTAwLjE0MTMgWz1dIFvDt10gMiBbK10gMi42IFs9XSBbw7ddIDEuMDE4IFs9XSDihpIgMTAwLjg1NTMifSwgIjQiOiB7ImFucyI6IDIsICJ0YWciOiAiTE9TIDQgwrcgVm9sYXRpbGl0eTogVm9sYXRpbGl0eSBhbmQgb3B0aW9uIHZhbHVlcyIsICJ0cmFwcyI6IFsicHV0IGZhbGxzIHdpdGggcmF0ZXMiLCAidm9sYXRpbGl0eSIsICIiXSwgImV4cCI6IFsiQSBpcyBpbmNvcnJlY3QgYmVjYXVzZSBpdCBhc3N1bWVzIGhpZ2hlciByYXRlcyBtYWtlIHRoZSBwdXQgbGVzcyB2YWx1YWJsZS4iLCAiQiBpcyBpbmNvcnJlY3QgYmVjYXVzZSBpdCBhc3N1bWVzIHZvbGF0aWxpdHkgZG9lcyBub3QgY2hhbmdlIHRoZSBwdXQgdmFsdWUuIiwgIkMgaXMgY29ycmVjdCBiZWNhdXNlIGxvd2VyIHZvbGF0aWxpdHkgbWFrZXMgdGhlIHB1dCB3b3J0aCBsZXNzLCBzbyB0aGUgcHV0YWJsZSBib25kIGlzIHdvcnRoIGxlc3M6IGF0IDEwJSBpdCBpcyAxMDAuNzksIGFnYWluc3QgMTAwLjg2LiBTdGF0ZW1lbnQgMSBpcyBjb3JyZWN0LiBIaWdoZXIgcmF0ZXMgbG93ZXIgdGhlIHN0cmFpZ2h0IHZhbHVlIGFuZCBtYWtlIHRoZSBwdXQgbW9yZSBsaWtlbHkgdG8gYmUgdXNlZCwgc28gdGhlIHB1dCBnYWlucyB2YWx1ZS4gU3RhdGVtZW50IDIgaXMgY29ycmVjdDogPGI+Ym90aCBzdGF0ZW1lbnRzPC9iPi4iXSwgImNhbGMiOiBbXSwgImtleXMiOiAiIn0sICI1IjogeyJhbnMiOiAwLCAidGFnIjogIkxPUyAzIMK3IEFyYml0cmFnZS1mcmVlIGZyYW1ld29yazogVGhlIGFyYml0cmFnZS1mcmVlIGZyYW1ld29yayIsICJ0cmFwcyI6IFsiIiwgIm5vIGRpdmlzaW9uIiwgImRpdmlkZXMgYnkgNCJdLCAiZXhwIjogWyJBIGlzIGNvcnJlY3QuIFVwcGVyIHJhdGUgPSBsb3dlciByYXRlIMOXIGU8c3VwPjLPgzwvc3VwPi4gz4MgPSBsbigzLjQwIMO3IDIuNjApIMO3IDIgPSAwLjI2ODI2NCDDtyAyID0gPGI+MTMuNDElPC9iPi4iLCAiQiBpcyBpbmNvcnJlY3QgYmVjYXVzZSBpdCBmb3JnZXRzIHRvIGRpdmlkZSB0aGUgbG9nIGJ5IDIuIiwgIkMgaXMgaW5jb3JyZWN0IGJlY2F1c2UgaXQgZGl2aWRlcyBieSA0LCBhcyBpZiB0aGUgcmF0ZXMgd2VyZSB0d28gc3RlcHMgYXBhcnQuIl0sICJjYWxjIjogW10sICJrZXlzIjogIkJBIElJIFBsdXM6IDMuNCBbw7ddIDIuNiBbPV0gW0xOXSBbw7ddIDIgWz1dIOKGkiAwLjEzNDEzMiJ9LCAiNiI6IHsiYW5zIjogMiwgInRhZyI6ICJMT1MgNyDCtyBUaGUgT0FTOiBWYWx1ZSB3aXRoIGFuIE9BUyIsICJ0cmFwcyI6IFsibm8gT0FTIiwgImNhbGwgaWdub3JlZCIsICIiXSwgImV4cCI6IFsiQSBpcyBpbmNvcnJlY3QgYmVjYXVzZSBpdCBsZWF2ZXMgb3V0IHRoZSBPQVMuIiwgIkIgaXMgaW5jb3JyZWN0IGJlY2F1c2UgaXQgaWdub3JlcyB0aGUgY2FsbCBhdCB0aGUgbG93ZXIgbm9kZS4iLCAiQyBpcyBjb3JyZWN0LiBVcHBlciBub2RlOiAxMDMuNSDDtyAxLjAzOCA9IDk5LjcxMTAuIExvd2VyIG5vZGU6IDEwMy41IMO3IDEuMDMwID0gMTAwLjQ4NTQsIGFib3ZlIDEwMCwgc28gaXQgaXMgY2FsbGVkOiAxMDAuIFRvZGF5OiAoOTkuNzExMCArIDEwMCkgw7cgMiArIDMuNSA9IDEwMy4zNTU1OyDDtyAxLjAyNyA9IDxiPjEwMC42NDwvYj4uIl0sICJjYWxjIjogW10sICJrZXlzIjogIkJBIElJIFBsdXM6IDEwMy41IFvDt10gMS4wMzggWz1dIOKGkiA5OS43MTEwOyAxMDMuNSBbw7ddIDEuMDMwIFs9XSDihpIgMTAwLjQ4NTQsIGNhbGwg4oaSIDEwMDsgOTkuNzExMCBbK10gMTAwIFs9XSBbw7ddIDIgWytdIDMuNSBbPV0gW8O3XSAxLjAyNyBbPV0g4oaSIDEwMC42MzgzIn0sICI3IjogeyJhbnMiOiAxLCAidGFnIjogIkxPUyA3IMK3IFRoZSBPQVM6IFZhbHVlIHdpdGggYW4gT0FTIiwgInRyYXBzIjogWyJkaXJlY3Rpb24iLCAiIiwgImZhaXIiXSwgImV4cCI6IFsiQSBpcyBpbmNvcnJlY3QgYmVjYXVzZSBpdCB0cmVhdHMgYSBwcmljZSBhYm92ZSB0aGUgdmFsdWUgYXMgY2hlYXAuIiwgIkIgaXMgY29ycmVjdCBiZWNhdXNlIGF0IHRoZSBwZWVyIE9BUyBvZiA0MCBicCB0aGUgYm9uZCBpcyB3b3J0aCAxMDAuNjQsIGJ1dCBpdCB0cmFkZXMgYXQgMTAwLjkwLiBUbyBmaXQgdGhlIGhpZ2hlciBwcmljZSwgdGhlIHNwcmVhZCBtdXN0IGJlIHNtYWxsZXI6IGl0cyBPQVMgaXMgYmVsb3cgNDAgYnAsIHNvIGl0IGlzIDxiPnJpY2g8L2I+LiIsICJDIGlzIGluY29ycmVjdCBiZWNhdXNlIGl0IGFzc3VtZXMgdGhlIHByaWNlIG1hdGNoZXMgdGhlIHZhbHVlIGF0IDQwIGJwLiJdLCAiY2FsYyI6IFtdLCAia2V5cyI6ICIifSwgIjgiOiB7ImFucyI6IDAsICJ0YWciOiAiTE9TIDggwrcgVm9sYXRpbGl0eSBhbmQgdGhlIE9BUzogVm9sYXRpbGl0eSBhbmQgdGhlIE9BUyIsICJ0cmFwcyI6IFsiIiwgImRpcmVjdGlvbiIsICJubyBsaW5rIl0sICJleHAiOiBbIkEgaXMgY29ycmVjdCBiZWNhdXNlIHdpdGggdG9vIGxpdHRsZSB2b2xhdGlsaXR5LCB0aGUgY2FsbCBpcyB3b3J0aCB0b28gbGl0dGxlIGFuZCB0aGUgY2FsbGFibGUgYm9uZCB0b28gbXVjaCBhdCBhbnkgc3ByZWFkLiBUbyBicmluZyB0aGUgbW9kZWwgdmFsdWUgZG93biB0byB0aGUgcHJpY2UsIHRoZSBzcHJlYWQgaGFzIHRvIGJlIGxhcmdlci4gU28gdGhlIE9BUyBjb21lcyBvdXQgPGI+dG9vIGhpZ2g8L2I+LCBhbmQgdGhlIGJvbmQgbG9va3MgY2hlYXBlciB0aGFuIGl0IHJlYWxseSBpcy4iLCAiQiBpcyBpbmNvcnJlY3QgYmVjYXVzZSBpdCByZXZlcnNlcyB0aGUgbGluazogaGlnaGVyIHZvbGF0aWxpdHkgbG93ZXJzIGEgY2FsbGFibGUgYm9uZCdzIE9BUy4iLCAiQyBpcyBpbmNvcnJlY3QgYmVjYXVzZSBpdCBhc3N1bWVzIHRoZSBPQVMgaWdub3JlcyB0aGUgdm9sYXRpbGl0eSB1c2VkLiJdLCAiY2FsYyI6IFtdLCAia2V5cyI6ICIifSwgIjkiOiB7ImFucyI6IDEsICJ0YWciOiAiTE9TIDEzIMK3IENhcHBlZCBhbmQgZmxvb3JlZCBmbG9hdGVyczogRmxvb3JlZCBmbG9hdGVyIiwgInRyYXBzIjogWyJmbG9vciBpZ25vcmVkIiwgIiIsICJub3QgZGlzY291bnRlZCJdLCAiZXhwIjogWyJBIGlzIGluY29ycmVjdCBiZWNhdXNlIGl0IGlnbm9yZXMgdGhlIGZsb29yOiBhIGNvdXBvbiBhdCB0aGUgbm9kZSByYXRlIGlzIHdvcnRoIGV4YWN0bHkgMTAwLiIsICJCIGlzIGNvcnJlY3QgYmVjYXVzZSB0aGUgcmF0ZSBzZXQgYXQgdGhpcyBub2RlIGlzIDIuOTI5OSUsIGJlbG93IHRoZSAzLjAlIGZsb29yLCBzbyB0aGUgY291cG9uIHBhaWQgYXQgeWVhciAzIGlzIDMuMDAuICgxMDAgKyAzKSDDtyAxLjAyOTI5OSA9IDxiPjEwMC4wNzwvYj4uIiwgIkMgaXMgaW5jb3JyZWN0IGJlY2F1c2UgaXQgbGVhdmVzIHRoZSB5ZWFyLTMgY2FzaCBmbG93IHVuZGlzY291bnRlZC4iXSwgImNhbGMiOiBbXSwgImtleXMiOiAiQkEgSUkgUGx1czogMTAzIFvDt10gMS4wMjkyOTkgWz1dIOKGkiAxMDAuMDY4MSJ9LCAiMTAiOiB7ImFucyI6IDIsICJ0YWciOiAiTE9TIDEzIMK3IENhcHBlZCBhbmQgZmxvb3JlZCBmbG9hdGVyczogRmxvb3JlZCBmbG9hdGVyIiwgInRyYXBzIjogWyJmaXJzdCBjb3Vwb24iLCAicGFyIiwgIiJdLCAiZXhwIjogWyJBIGlzIGluY29ycmVjdCBiZWNhdXNlIGl0IGZvcmdldHMgdGhhdCB0aGUgZmlyc3QgY291cG9uLCBzZXQgdG9kYXkgYXQgMi4yMCUsIGlzIGZsb29yZWQgdG9vLiIsICJCIGlzIGluY29ycmVjdCBiZWNhdXNlIGl0IHZhbHVlcyB0aGUgZmxvYXRlciBhdCBwYXIsIGFzIGlmIGl0IGhhZCBubyBmbG9vci4iLCAiQyBpcyBjb3JyZWN0LiBZZWFyIDI6IG9ubHkgdGhlIGxvd2VzdCBub2RlIGlzIGFib3ZlIDEwMCAoMTAwLjA2ODEpLiBZZWFyIDEgdXBwZXI6IHRoZSByYXRlIGlzIGFib3ZlIHRoZSBmbG9vciwgc28gdGhlIG5vZGUgaXMgd29ydGggMTAwLiBZZWFyIDEgbG93ZXI6IHRoZSByYXRlIDIuNzcwNCUgaXMgYmVsb3cgMy4wJTogKDEwMCArIDEwMC4wNjgxKSDDtyAyICsgMyA9IDEwMy4wMzQxOyDDtyAxLjAyNzcwNCA9IDEwMC4yNTY1LiBUb2RheTogMi4yMCUgaXMgYmVsb3cgdGhlIGZsb29yIHRvbzogKDEwMCArIDEwMC4yNTY1KSDDtyAyICsgMyA9IDEwMy4xMjgzOyDDtyAxLjAyMiA9IDxiPjEwMC45MTwvYj4uIl0sICJjYWxjIjogW10sICJrZXlzIjogIkJBIElJIFBsdXM6IHllYXIgMSBsb3dlcjogMTAwIFsrXSAxMDAuMDY4MSBbPV0gW8O3XSAyIFsrXSAzIFs9XSBbw7ddIDEuMDI3NzA0IFs9XSDihpIgMTAwLjI1NjU7IHRvZGF5OiAxMDAgWytdIDEwMC4yNTY1IFs9XSBbw7ddIDIgWytdIDMgWz1dIFvDt10gMS4wMjIgWz1dIOKGkiAxMDAuOTA4MyJ9LCAiMTEiOiB7ImFucyI6IDEsICJ0YWciOiAiTE9TIDEzIMK3IENhcHBlZCBhbmQgZmxvb3JlZCBmbG9hdGVyczogQ2FwcGVkIGZsb2F0ZXIiLCAidHJhcHMiOiBbImNhcCBhZGRlZCIsICIiLCAiZmxvb3IgbGVmdCBvdXQiXSwgImV4cCI6IFsiQSBpcyBpbmNvcnJlY3QgYmVjYXVzZSBpdCBhZGRzIHRoZSBjYXAncyB2YWx1ZSBpbnN0ZWFkIG9mIHRha2luZyBpdCBhd2F5LiIsICJCIGlzIGNvcnJlY3QuIENhcCB2YWx1ZSA9IDEwMCDiiJIgOTkuMzggPSAwLjYyLiBGbG9vciB2YWx1ZSA9IDEwMC45MSDiiJIgMTAwID0gMC45MS4gRjMgPSAxMDAg4oiSIDAuNjIgKyAwLjkxID0gPGI+MTAwLjI5PC9iPi4gKEEgZnVsbCB0cmVlIGdpdmVzIDEwMC4yOTI1LikiLCAiQyBpcyBpbmNvcnJlY3QgYmVjYXVzZSBpdCBsZWF2ZXMgb3V0IHRoZSBmbG9vci4iXSwgImNhbGMiOiBbXSwgImtleXMiOiAiQkEgSUkgUGx1czogMTAwIFviiJJdIDAuNjIgWytdIDAuOTEgWz1dIOKGkiAxMDAuMjkifSwgIjEyIjogeyJhbnMiOiAwLCAidGFnIjogIkxPUyAxMyDCtyBDYXBwZWQgYW5kIGZsb29yZWQgZmxvYXRlcnM6IEZsb29yZWQgZmxvYXRlciIsICJ0cmFwcyI6IFsiIiwgIm93bmVyIiwgInZvbGF0aWxpdHkiXSwgImV4cCI6IFsiQSBpcyBjb3JyZWN0IGJlY2F1c2UgdGhlIGZsb29yIHByb3RlY3RzIHRoZSBpbnZlc3RvciB3aGVuIHJhdGVzIGZhbGwsIHNvIGl0IGlzIHRoZSBpbnZlc3RvcidzIG9wdGlvbiBhbmQgYWRkcyB2YWx1ZS4gU3RhdGVtZW50IDEgaXMgY29ycmVjdC4gTW9yZSB2b2xhdGlsaXR5IG1ha2VzIHRoZSBmbG9vciB3b3J0aCBtb3JlLCBzbyBGMiBnYWlucyB2YWx1ZS4gU3RhdGVtZW50IDIgaXMgd3Jvbmc6IDxiPlN0YXRlbWVudCAxIG9ubHk8L2I+LiIsICJCIGlzIGluY29ycmVjdCBiZWNhdXNlIGl0IHRyZWF0cyB0aGUgZmxvb3IgYXMgdGhlIGlzc3VlcidzIG9wdGlvbi4iLCAiQyBpcyBpbmNvcnJlY3QgYmVjYXVzZSBtb3JlIHZvbGF0aWxpdHkgcmFpc2VzIHRoZSB2YWx1ZSBvZiB0aGUgaW52ZXN0b3IncyBmbG9vci4iXSwgImNhbGMiOiBbXSwgImtleXMiOiAiIn0sICIxMyI6IHsiYW5zIjogMiwgInRhZyI6ICJMT1MgOSDCtyBFZmZlY3RpdmUgZHVyYXRpb246IEVmZmVjdGl2ZSBkdXJhdGlvbiIsICJ0cmFwcyI6IFsibm8gMiIsICJzdHJhaWdodCIsICIiXSwgImV4cCI6IFsiQSBpcyBpbmNvcnJlY3QgYmVjYXVzZSBpdCBmb3JnZXRzIHRoZSAyIGluIHRoZSBkZW5vbWluYXRvci4iLCAiQiBpcyBpbmNvcnJlY3QgYmVjYXVzZSBpdCB0YWtlcyB0aGUgb3B0aW9uLWZyZWUgYm9uZCdzIGR1cmF0aW9uLiIsICJDIGlzIGNvcnJlY3QuICgxMDMuMzE4MSDiiJIgMTAxLjM3MDApIMO3ICgyIMOXIDAuMDAzIMOXIDEwMi40NzMxKSA9IDEuOTQ4MSDDtyAwLjYxNDgzOSA9IDxiPjMuMTc8L2I+LiBMb3dlciB0aGFuIHRoZSBzdHJhaWdodCBib25kJ3MgNC41MSwgYmVjYXVzZSB0aGUgY2FsbCBjYXBzIHRoZSBwcmljZSByaXNlIHdoZW4gcmF0ZXMgZmFsbC4iXSwgImNhbGMiOiBbXSwgImtleXMiOiAiQkEgSUkgUGx1czogMTAzLjMxODEgW+KIkl0gMTAxLjM3MDAgWz1dIFvDt10gMiBbw7ddIC4wMDMgW8O3XSAxMDIuNDczMSBbPV0g4oaSIDMuMTY4NSJ9LCAiMTQiOiB7ImFucyI6IDIsICJ0YWciOiAiTE9TIDEyIMK3IEVmZmVjdGl2ZSBjb252ZXhpdHk6IEVmZmVjdGl2ZSBjb252ZXhpdHkiLCAidHJhcHMiOiBbIs6UIG5vdCBzcXVhcmVkIiwgInN0cmFpZ2h0IiwgIiJdLCAiZXhwIjogWyJBIGlzIGluY29ycmVjdCBiZWNhdXNlIGl0IGRpdmlkZXMgYnkgzpRDdXJ2ZSBpbnN0ZWFkIG9mIM6UQ3VydmXCsi4iLCAiQiBpcyBpbmNvcnJlY3QgYmVjYXVzZSBpdCB0YWtlcyB0aGUgb3B0aW9uLWZyZWUgYm9uZCdzIGNvbnZleGl0eS4iLCAiQyBpcyBjb3JyZWN0LiAxMDMuMzE4MSArIDEwMS4zNzAwIOKIkiAyIMOXIDEwMi40NzMxID0g4oiSMC4yNTgxLiDiiJIwLjI1ODEgw7cgKDAuMDAzwrIgw5cgMTAyLjQ3MzEpID0gPGI+4oiSMjc5Ljk8L2I+LiBOZWdhdGl2ZTogd2hlbiByYXRlcyBmYWxsLCB0aGUgY2FsbCBzdG9wcyB0aGUgcHJpY2UgcmlzaW5nIGFzIGZhc3QuIl0sICJjYWxjIjogW10sICJrZXlzIjogIkJBIElJIFBsdXM6IDEwMy4zMTgxIFsrXSAxMDEuMzcwMCBb4oiSXSAyIFvDl10gMTAyLjQ3MzEgWz1dIFvDt10gLjAwMyBbeMKyXSBbw7ddIDEwMi40NzMxIFs9XSDihpIg4oiSMjc5LjkifSwgIjE1IjogeyJhbnMiOiAwLCAidGFnIjogIkxPUyAxMSDCtyBPbmUtc2lkZWQgYW5kIGtleSByYXRlIGR1cmF0aW9uczogT25lLXNpZGVkIGR1cmF0aW9ucyIsICJ0cmFwcyI6IFsiIiwgInB1dGFibGUgY29udmV4aXR5IiwgImJvdGgiXSwgImV4cCI6IFsiQSBpcyBjb3JyZWN0LiBVcC1kdXJhdGlvbiA9ICgxMDIuNDczMSDiiJIgMTAxLjM3MDApIMO3ICgwLjAwMyDDlyAxMDIuNDczMSkgPSAzLjU5OyBkb3duLWR1cmF0aW9uID0gKDEwMy4zMTgxIOKIkiAxMDIuNDczMSkgw7cgKDAuMDAzIMOXIDEwMi40NzMxKSA9IDIuNzUuIFN0YXRlbWVudCAxIGlzIGNvcnJlY3QuIEEgcHV0IGZsb29ycyB0aGUgcHJpY2Ugd2hlbiByYXRlcyByaXNlLCB3aGljaCBiZW5kcyB0aGUgcHJpY2UgY3VydmUgdXB3YXJkczogYSBwdXRhYmxlIGJvbmQgaGFzIHBvc2l0aXZlIGNvbnZleGl0eS4gU3RhdGVtZW50IDIgaXMgd3Jvbmc6IDxiPlN0YXRlbWVudCAxIG9ubHk8L2I+LiIsICJCIGlzIGluY29ycmVjdCBiZWNhdXNlIGl0IG1pc3Rha2VzIHRoZSBwdXRhYmxlIGJvbmQgZm9yIGEgY2FsbGFibGUgb25lOiBvbmx5IGEgY2FsbGFibGUgYm9uZCBjYW4gaGF2ZSBuZWdhdGl2ZSBjb252ZXhpdHkuIiwgIkMgaXMgaW5jb3JyZWN0IGJlY2F1c2Ugc3RhdGVtZW50IDIgaXMgd3Jvbmc6IHB1dHMgYWRkIHBvc2l0aXZlIGNvbnZleGl0eS4iXSwgImNhbGMiOiBbXSwgImtleXMiOiAiQkEgSUkgUGx1czogdXA6IDEwMi40NzMxIFviiJJdIDEwMS4zNzAwIFs9XSBbw7ddIC4wMDMgW8O3XSAxMDIuNDczMSBbPV0g4oaSIDMuNTg4MzsgZG93bjogMTAzLjMxODEgW+KIkl0gMTAyLjQ3MzEgWz1dIFvDt10gLjAwMyBbw7ddIDEwMi40NzMxIFs9XSDihpIgMi43NDg3In0sICIxNiI6IHsiYW5zIjogMCwgInRhZyI6ICJMT1MgMTEgwrcgT25lLXNpZGVkIGFuZCBrZXkgcmF0ZSBkdXJhdGlvbnM6IEtleSByYXRlIGR1cmF0aW9ucyIsICJ0cmFwcyI6IFsiIiwgInVubGlrZWx5IHB1dCIsICJtYXR1cml0eSJdLCAiZXhwIjogWyJBIGlzIGNvcnJlY3QgYmVjYXVzZSBhbG1vc3QgYWxsIG9mIHRoZSBkdXJhdGlvbiAoMi42NSBvZiAyLjk3KSBzaXRzIGF0IHRoZSAzLXllYXIgcmF0ZSwgdGhlIHB1dCBkYXRlLiBUaGUgMi43NSUgY291cG9uIGlzIGxvdywgc28gdGhlIGJvbmQgaXMgbGlrZWx5IHRvIGJlIDxiPnB1dCBhdCB5ZWFyIDM8L2I+OiBpdCB0cmFkZXMgbGlrZSBhIDMteWVhciBib25kLiIsICJCIGlzIGluY29ycmVjdCBiZWNhdXNlIGl0IHJlYWRzIHRoZSBzbWFsbCA1LXllYXIgZmlndXJlIGFzIHRoZSBtYWluIGV4cG9zdXJlLiIsICJDIGlzIGluY29ycmVjdCBiZWNhdXNlIGl0IGFzc3VtZXMgdGhlIGxhcmdlc3Qga2V5IHJhdGUgZHVyYXRpb24gc2l0cyBhdCBtYXR1cml0eS4iXSwgImNhbGMiOiBbXSwgImtleXMiOiAiIn0sICIxNyI6IHsiYW5zIjogMSwgInRhZyI6ICJMT1MgMTUgwrcgQSBjb252ZXJ0aWJsZSdzIHZhbHVlOiBDb252ZXJzaW9uIHZhbHVlLCBwcmVtaXVtcywgbWluaW11bSB2YWx1ZSIsICJ0cmFwcyI6IFsiY29udmVyc2lvbiBwcmljZSIsICIiLCAiZGVub21pbmF0b3IiXSwgImV4cCI6IFsiQSBpcyBpbmNvcnJlY3QgYmVjYXVzZSBpdCB1c2VzIHRoZSBjb252ZXJzaW9uIHByaWNlIG9mIDQwLjAwIGluc3RlYWQgb2YgdGhlIG1hcmtldCBjb252ZXJzaW9uIHByaWNlLiIsICJCIGlzIGNvcnJlY3QuIENvbnZlcnNpb24gcmF0aW8gPSAxLDAwMCDDtyA0MCA9IDI1IHNoYXJlcy4gTWFya2V0IGNvbnZlcnNpb24gcHJpY2UgPSA5NjUgw7cgMjUgPSAzOC42MC4gUHJlbWl1bSBwZXIgc2hhcmUgPSAzOC42MCDiiJIgMzMuNjAgPSA1LjAwLiBSYXRpbyA9IDUuMDAgw7cgMzMuNjAgPSA8Yj4xNC44OCU8L2I+LiIsICJDIGlzIGluY29ycmVjdCBiZWNhdXNlIGl0IGRpdmlkZXMgYnkgdGhlIG1hcmtldCBjb252ZXJzaW9uIHByaWNlIGluc3RlYWQgb2YgdGhlIHNoYXJlIHByaWNlLiJdLCAiY2FsYyI6IFtdLCAia2V5cyI6ICJCQSBJSSBQbHVzOiA5NjUgW8O3XSAyNSBbPV0gW+KIkl0gMzMuNiBbPV0gW8O3XSAzMy42IFs9XSDihpIgMC4xNDg4In0sICIxOCI6IHsiYW5zIjogMiwgInRhZyI6ICJMT1MgMTUgwrcgQSBjb252ZXJ0aWJsZSdzIHZhbHVlOiBDb252ZXJzaW9uIHZhbHVlLCBwcmVtaXVtcywgbWluaW11bSB2YWx1ZSIsICJ0cmFwcyI6IFsiZGVub21pbmF0b3IiLCAid3JvbmcgcHJlbWl1bSIsICIiXSwgImV4cCI6IFsiQSBpcyBpbmNvcnJlY3QgYmVjYXVzZSBpdCBkaXZpZGVzIGJ5IHRoZSBjb252ZXJ0aWJsZSdzIHByaWNlIGluc3RlYWQgb2YgdGhlIHN0cmFpZ2h0IHZhbHVlLiIsICJCIGlzIGluY29ycmVjdCBiZWNhdXNlIGl0IGdpdmVzIHRoZSBtYXJrZXQgY29udmVyc2lvbiBwcmVtaXVtIHJhdGlvLiIsICJDIGlzIGNvcnJlY3QuIDk2NSDDtyA5MTAg4oiSIDEgPSA8Yj42LjA0JTwvYj4uIFRoZSBzbWFsbGVyIHRoaXMgcHJlbWl1bSwgdGhlIGxlc3MgeW91IGdpdmUgdXAgaWYgdGhlIHNoYXJlcyBkbyBiYWRseS4iXSwgImNhbGMiOiBbXSwgImtleXMiOiAiQkEgSUkgUGx1czogOTY1IFvDt10gOTEwIFviiJJdIDEgWz1dIOKGkiAwLjA2MDQifSwgIjE5IjogeyJhbnMiOiAxLCAidGFnIjogIkxPUyAxNyDCtyBDb252ZXJ0aWJsZSB2cyBib25kIHZzIHNoYXJlczogQ29udmVydGlibGUgdnMgYm9uZCB2cyBzaGFyZXMiLCAidHJhcHMiOiBbImxpa2UgdGhlIHNoYXJlcyIsICIiLCAiZmxvb3IgaWdub3JlZCJdLCAiZXhwIjogWyJBIGlzIGluY29ycmVjdCBiZWNhdXNlIGl0IHRyZWF0cyB0aGUgYm9uZCBhcyBpZiBpdCB3ZXJlIGRlZXAgaW4gdGhlIG1vbmV5LiIsICJCIGlzIGNvcnJlY3QgYmVjYXVzZSB0aGUgY29udmVyc2lvbiB2YWx1ZSBpcyA4NDAsIHdlbGwgYmVsb3cgdGhlIHByaWNlIG9mIDk2NSwgd2hpY2ggc2l0cyBjbG9zZSB0byB0aGUgc3RyYWlnaHQgdmFsdWUgb2YgOTEwLiBXaXRoIHRoZSBzaGFyZXMgdGhpcyBmYXIgYmVsb3cgdGhlIGNvbnZlcnNpb24gcHJpY2UsIHRoZSBib25kIHRyYWRlcyBtb3N0bHkgbGlrZSBhIHN0cmFpZ2h0IGJvbmQuIEEgMjAlIGZhbGwgaW4gdGhlIHNoYXJlcyBtb3ZlcyBpdCA8Yj5tdWNoIGxlc3MgdGhhbiAyMCU8L2I+LiIsICJDIGlzIGluY29ycmVjdCBiZWNhdXNlIGl0IGlnbm9yZXMgdGhlIHN0cmFpZ2h0IHZhbHVlLCB3aGljaCBpcyB0aGUgZmxvb3IuIl0sICJjYWxjIjogW10sICJrZXlzIjogIiJ9LCAiMjAiOiB7ImFucyI6IDAsICJ0YWciOiAiTE9TIDE2IMK3IFZhbHVpbmcgYSBjb252ZXJ0aWJsZTogVmFsdWluZyBhIGNvbnZlcnRpYmxlIiwgInRyYXBzIjogWyIiLCAidGFrZSB0aGUgY2FzaCIsICJib3RoIl0sICJleHAiOiBbIkEgaXMgY29ycmVjdC4gQ2FsbGFibGUgY29udmVydGlibGUgPSBzdHJhaWdodCBib25kICsgY2FsbCBvbiB0aGUgc2hhcmVzIOKIkiBpc3N1ZXIgY2FsbC4gU3RhdGVtZW50IDEgaXMgY29ycmVjdC4gQXQgNDUuMDAsIGNvbnZlcnRpbmcgZ2l2ZXMgMjUgw5cgNDUgPSAxLDEyNSwgbW9yZSB0aGFuIHRoZSAxLDA1MCBjYWxsIHByaWNlLiBIb2xkZXJzIGNvbnZlcnQ6IHRoZSBjYWxsIGZvcmNlcyBjb252ZXJzaW9uLiBTdGF0ZW1lbnQgMiBpcyB3cm9uZzogPGI+U3RhdGVtZW50IDEgb25seTwvYj4uIiwgIkIgaXMgaW5jb3JyZWN0IGJlY2F1c2UgaXQgdGFrZXMgMSwwNTAgaW4gY2FzaCB3aGVuIGNvbnZlcnRpbmcgZ2l2ZXMgbW9yZS4iLCAiQyBpcyBpbmNvcnJlY3QgYmVjYXVzZSBzdGF0ZW1lbnQgMiBpcyB3cm9uZzogaG9sZGVycyB3b3VsZCBjb252ZXJ0LiJdLCAiY2FsYyI6IFtdLCAia2V5cyI6ICJCQSBJSSBQbHVzOiAyNSBbw5ddIDQ1IFs9XSDihpIgMSwxMjUifX19';
+const CFG = { key: 'eo-itemsets-official-v1', mins: 60 };
+let state = {};
+try { state = JSON.parse(localStorage.getItem(CFG.key) || '{}') || {}; } catch (e) { state = {}; }
+const save = () => { try { localStorage.setItem(CFG.key, JSON.stringify(state)); } catch (e) {} };
+const hot = window.claude && window.claude.hot;
+let started = false;
+function go(d) { if (started) return; started = true; start(d || {}); }
+function start(d) {
+if (!state.p && d && d.p) state = d;
+if (!state.p || typeof state.p !== 'object') state.p = {};
+if (hot && hot.snapshot) { try { hot.snapshot(() => state); } catch (e) {} }
+const DATA = JSON.parse(new TextDecoder().decode(Uint8Array.from(atob(ENC), c => c.charCodeAt(0))));
+const L = 'ABC';
+const cards = [...document.querySelectorAll('.q')];
+const total = cards.length;
+const $ = id => document.getElementById(id);
+const el = (tag, cls, txt) => { const x = document.createElement(tag); if (cls) x.className = cls; if (txt != null) x.textContent = txt; return x; };
+const esc = s => String(s).replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' })[c]);
+const done = () => !!state.sub;
+const pick = n => (state.p[n] == null ? null : +state.p[n]);
+const answered = () => cards.filter(q => pick(q.dataset.n) != null).length;
+const right = () => cards.filter(q => pick(q.dataset.n) === DATA.qs[q.dataset.n].ans).length;
+const golink = $('golink'), prog = $('prog'), sbtn = $('submitbtn'), smsg = $('submitmsg'), rbtn = $('restartbtn'), res = $('results'), tbtn = $('timerbtn');
+const MSG = smsg.textContent;
+
+function syncPicks() {
+  cards.forEach(q => {
+    const p = pick(q.dataset.n);
+    q.querySelectorAll('input').forEach(r => { r.checked = p === +r.value; r.closest('.opt').classList.toggle('picked', r.checked); });
+  });
+}
+function progress() {
+  prog.innerHTML = done() ? 'Score: ' + right() + '/' + total : '<span class="aw">Answered </span>' + answered() + ' of ' + total;
+}
+cards.forEach(q => q.querySelectorAll('input').forEach(r => r.addEventListener('change', () => {
+  if (done()) { syncPicks(); return; }
+  state.p[q.dataset.n] = +r.value; save(); syncPicks(); progress();
+  if (armed) { armed = false; sbtn.classList.remove('warn'); sbtn.textContent = 'Submit all answers'; smsg.textContent = MSG; }
+})));
+
+function mark(on) {
+  cards.forEach(q => {
+    const n = q.dataset.n, K = DATA.qs[n], p = pick(n), mk = $('mk-' + n);
+    q.classList.toggle('locked', on);
+    q.querySelectorAll('input').forEach(r => { r.disabled = on; });
+    q.querySelectorAll('.opt').forEach((o, i) => { o.classList.toggle('is-ans', on && i === K.ans); o.classList.toggle('is-wrong', on && p === i && p !== K.ans); });
+    mk.hidden = !on; mk.className = 'mk';
+    if (on) {
+      mk.classList.add(p === K.ans ? 'ok' : 'no');
+      mk.textContent = p === K.ans ? 'Correct: ' + L[K.ans] + '.' : (p == null ? 'Not answered. ' : 'Your answer: ' + L[p] + '. ') + (p === K.ans ? '' : 'Correct answer: ' + L[K.ans] + '.');
+    }
+  });
+}
+function renderKey() {
+  const bys = $('bysets'); bys.textContent = '';
+  DATA.sets.forEach((S, i) => {
+    const r = S.qs.filter(n => pick(n) === DATA.qs[n].ans).length;
+    const row = el('div', 'row'); row.append(el('span', null, 'Item set ' + (i + 1) + ': ' + S.name + ' (Questions ' + S.qs[0] + ' to ' + S.qs[S.qs.length - 1] + ')'));
+    const tr = el('span', 'tr'), fl = el('span', 'fl'); fl.style.width = (100 * r / S.qs.length) + '%'; tr.append(fl); row.append(tr);
+    row.append(el('span', null, r + '/' + S.qs.length)); bys.append(row);
+  });
+  const c = right();
+  $('score').textContent = c + '/' + total;
+  $('pct').textContent = Math.round(100 * c / total) + '% correct';
+  const out = [];
+  cards.forEach(q => {
+    const n = q.dataset.n, K = DATA.qs[n], p = pick(n);
+    const stem = q.querySelector('.stem').textContent.replace(/^\s*\d+\.\s*/, '');
+    const opts = [...q.querySelectorAll('.ot')].map(o => o.textContent);
+    let h = '<div class="ka" id="ka-' + n + '"><p><span class="qn">' + n + '.</span>' + esc(stem) + '</p>';
+    opts.forEach((t, i) => {
+      const cls = i === K.ans ? ' ok' : (i === p ? ' no' : '');
+      h += '<div class="kopt' + cls + '"><span class="L">' + L[i] + '.</span><span>' + esc(t) +
+        (i === K.ans ? '<span class="tag">Correct</span>' : '') + (i === p ? '<span class="tag">Your answer</span>' : '') + '</span></div>';
+    });
+    h += '<p class="ans"><b>Answer: ' + L[K.ans] + '</b>' + (p == null ? ' <span class="m">(not answered)</span>' : '') + '</p>';
+    h += '<p>' + K.exp[K.ans] + '</p>';
+    if (K.calc.length) h += '<table class="calc"><tbody>' + K.calc.map(r => '<tr><td>' + r[0] + '</td><td>' + r[1] + '</td></tr>').join('') + '</tbody></table>';
+    if (K.keys) h += '<p class="keys m">' + K.keys + '</p>';
+    [0, 1, 2].filter(i => i !== K.ans).forEach(i => { h += '<p>' + K.exp[i] + '</p>'; });
+    out.push(h + '</div>');
+  });
+  $('key').innerHTML = out.join('');
+}
+let th = 0;
+const tt = $('tt'), treset = $('treset');
+const EXAM = /exam/i.test(document.title);
+function mmss(ms) { const s = Math.max(0, Math.round(ms / 1000)); return Math.floor(s / 60) + ':' + String(s % 60).padStart(2, '0'); }
+function tlabel() {
+  treset.hidden = !state.tLeft;
+  if (state.tLeft) { tbtn.className = 'paused'; tt.innerHTML = mmss(state.tLeft) + '<span class="lw"> left</span><span class="pw"> \u00b7 paused</span>'; tbtn.title = 'Paused. Tap to carry on'; return; }
+  if (!state.tEnd) { tbtn.className = ''; tt.textContent = 'Start timer'; tbtn.title = 'Start a ' + CFG.mins + '-minute timer'; return; }
+  const left = state.tEnd - Date.now();
+  if (left <= 0) { clearInterval(th); th = 0; tbtn.className = 'over'; tt.textContent = 'Time\u2019s up'; tbtn.title = 'Tap to reset the timer'; return; }
+  tbtn.className = 'on'; tbtn.title = 'Tap to pause'; tt.innerHTML = mmss(left) + '<span class="lw"> left</span>';
+}
+function runTimer() { clearInterval(th); th = 0; if (state.tEnd && Date.now() < state.tEnd) th = setInterval(tlabel, 1000); tlabel(); }
+function pauseTimer() { if (state.tEnd && Date.now() < state.tEnd && !done()) { state.tLeft = state.tEnd - Date.now(); state.tEnd = 0; save(); runTimer(); } }
+tbtn.addEventListener('click', () => {
+  if (done()) return;
+  if (state.tLeft) { state.tEnd = Date.now() + state.tLeft; state.tLeft = 0; }
+  else if (state.tEnd && Date.now() < state.tEnd) { state.tLeft = state.tEnd - Date.now(); state.tEnd = 0; }
+  else if (state.tEnd) state.tEnd = 0;
+  else state.tEnd = Date.now() + CFG.mins * 60000;
+  save(); runTimer();
+});
+treset.addEventListener('click', () => { state.tEnd = 0; state.tLeft = 0; save(); runTimer(); });
+// practice sets pause by themselves when you leave; the exam-mode ones keep running, like the real exam
+window.__pauseTimer = EXAM ? () => {} : pauseTimer;
+if (!EXAM) { document.addEventListener('visibilitychange', () => { if (document.hidden) pauseTimer(); }); window.addEventListener('pagehide', pauseTimer); }
+function applySubmitted(scroll) {
+  state.tEnd = 0; state.tLeft = 0; runTimer(); tbtn.disabled = true; tt.textContent = 'Timer off';
+  mark(true); renderKey();
+  sbtn.hidden = true; rbtn.hidden = false; res.hidden = false; golink.textContent = 'Results'; golink.href = '#results';
+  smsg.textContent = 'Submitted. Your score and the answers are below.';
+  progress(); renderHL();
+  if (scroll) res.scrollIntoView({ block: 'start', behavior: matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth' });
+}
+let armed = false;
+sbtn.addEventListener('click', () => {
+  if (done()) return;
+  const un = total - answered();
+  if (un && !armed) {
+    armed = true; sbtn.classList.add('warn'); sbtn.textContent = 'Submit anyway';
+    smsg.textContent = 'You have ' + un + ' unanswered question' + (un > 1 ? 's' : '') + '. There is no penalty for guessing in the exam, so answer ' + (un > 1 ? 'them' : 'it') + ' first, or tap Submit anyway.';
+    return;
+  }
+  state.sub = true; save(); applySubmitted(true); report();
+});
+let rarmed = false;
+rbtn.addEventListener('click', () => {
+  if (!rarmed) { rarmed = true; rbtn.textContent = 'Tap again to clear every answer'; return; }
+  rarmed = false; rbtn.textContent = 'Clear my answers and start again';
+  state.p = {}; state.sub = false; state.tEnd = 0; state.tLeft = 0; save();
+  mark(false); syncPicks(); $('key').textContent = '';
+  armed = false; sbtn.hidden = false; sbtn.classList.remove('warn'); sbtn.textContent = 'Submit all answers'; smsg.textContent = MSG;
+  rbtn.hidden = true; res.hidden = true; tbtn.disabled = false; golink.textContent = 'Submit'; golink.href = '#submit'; runTimer(); progress();
+  $('set-1').scrollIntoView({ block: 'start' });
+});
+function summary() {
+  const c = right(), lines = [DATA.title + ': my results', 'Score ' + c + '/' + total + ' (' + Math.round(100 * c / total) + '%)'];
+  DATA.sets.forEach((S, i) => lines.push('Item set ' + (i + 1) + ' (' + S.name + '): ' + S.qs.filter(n => pick(n) === DATA.qs[n].ans).length + '/' + S.qs.length));
+  lines.push('');
+  cards.forEach(q => {
+    const n = q.dataset.n, K = DATA.qs[n], p = pick(n);
+    lines.push('Q' + n + ' [' + K.tag + ']: ' + (p == null ? 'not answered (answer ' + L[K.ans] + ')' :
+      'picked ' + L[p] + (p === K.ans ? ' (right)' : ' (wrong, answer ' + L[K.ans] + (K.traps[p] ? '; trap: ' + K.traps[p] : '') + ')')));
+  });
+  const hs = hlItems();
+  if (hs.length) { lines.push('', 'My highlights:'); hs.forEach(h => lines.push('- ' + h.label + ': \u201c' + h.text + '\u201d')); }
+  return lines.join('\n');
+}
+function report() {
+  try {
+    const sets = DATA.sets.map(S => ({ name: S.name, c: S.qs.filter(n => pick(n) === DATA.qs[n].ans).length, n: S.qs.length }));
+    const qs = cards.map(q => { const n = q.dataset.n, K = DATA.qs[n], p = pick(n); return { n: +n, tag: K.tag || '', ok: p === K.ans }; });
+    if (window.parent !== window) window.parent.postMessage({ kind: 'cfa-result', key: CFG.key, title: DATA.title, c: right(), n: total, sets, qs, summary: summary() }, location.origin);
+  } catch (e) {}
+}
+$('copybtn').addEventListener('click', () => {
+  const t = summary(), ta = $('copytext'), msg = $('copymsg');
+  ta.value = t;
+  const fallback = () => { ta.hidden = false; ta.focus(); ta.select(); msg.textContent = 'Copy the text below, then paste it into the chat.'; };
+  try { navigator.clipboard.writeText(t).then(() => { msg.textContent = 'Copied. Paste it into the chat with Claude.'; ta.hidden = false; }, fallback); } catch (e) { fallback(); }
+});
+/* ---------- highlighting ---------- */
+if (!state._hl || typeof state._hl !== 'object') state._hl = {};
+const HL = state._hl;
+const tool = document.getElementById('hltool'), hbtn = document.getElementById('hlbtn');
+const BAD = /^(TABLE|THEAD|TBODY|TR|OL|UL)$/;
+function texts(block) {
+  const w = document.createTreeWalker(block, NodeFilter.SHOW_TEXT), a = []; let n;
+  while ((n = w.nextNode())) if (!BAD.test(n.parentNode.nodeName)) a.push(n);
+  return a;
+}
+function offsetIn(block, node, off) {
+  const r = document.createRange(); r.selectNodeContents(block); r.setEnd(node, off);
+  return r.toString().length;
+}
+function unwrap(block) {
+  block.querySelectorAll('mark.hl').forEach(m => { const p = m.parentNode; while (m.firstChild) p.insertBefore(m.firstChild, m); p.removeChild(m); });
+  block.normalize();
+}
+function paint(block) {
+  unwrap(block);
+  const rs = HL[block.id]; if (!rs || !rs.length) return;
+  rs.forEach(([s, e]) => {
+    let pos = 0;
+    texts(block).forEach(n => {
+      const len = n.length, a = Math.max(s, pos) - pos, b = Math.min(e, pos + len) - pos; pos += len;
+      if (a >= b || !n.data.slice(a, b).trim()) return;
+      let mid = n; if (a > 0) mid = n.splitText(a); if (b - a < mid.length) mid.splitText(b - a);
+      const m = document.createElement('mark'); m.className = 'hl'; mid.parentNode.insertBefore(m, mid); m.append(mid);
+    });
+  });
+}
+function addRange(id, s, e) {
+  const rs = (HL[id] || []).concat([[s, e]]).sort((x, y) => x[0] - y[0]), out = [];
+  rs.forEach(r => { const last = out[out.length - 1]; if (last && r[0] <= last[1]) last[1] = Math.max(last[1], r[1]); else out.push([r[0], r[1]]); });
+  HL[id] = out;
+}
+let pend = null, hideT = 0;
+function hideTool() { tool.hidden = true; pend = null; }
+function place(rect) {
+  tool.hidden = false;
+  const w = tool.offsetWidth || 130, h = tool.offsetHeight || 46;
+  let x = rect.left + rect.width / 2 - w / 2, y = rect.bottom + 10;
+  if (y + h > innerHeight - 8) y = rect.top - h - 10;
+  x = Math.max(8, Math.min(innerWidth - w - 8, x)); y = Math.max(8, Math.min(innerHeight - h - 8, y));
+  tool.style.left = x + 'px'; tool.style.top = y + 'px';
+}
+function blockOf(node) { const e = node.nodeType === 1 ? node : node.parentNode; return e && e.closest ? e.closest('[data-hl]') : null; }
+function onSel() {
+  const sel = getSelection();
+  if (!sel || !sel.rangeCount || sel.isCollapsed) { if (pend && pend.add) { clearTimeout(hideT); hideT = setTimeout(hideTool, 450); } return; }
+  const r = sel.getRangeAt(0), b = blockOf(r.startContainer);
+  if (!b || b !== blockOf(r.endContainer) || !b.id) { hideTool(); return; }
+  let s = offsetIn(b, r.startContainer, r.startOffset), e = offsetIn(b, r.endContainer, r.endOffset);
+  const txt = b.textContent;
+  while (s < e && /\s/.test(txt[s])) s++;
+  while (e > s && /\s/.test(txt[e - 1])) e--;
+  if (e - s < 1) { hideTool(); return; }
+  clearTimeout(hideT);
+  pend = { add: true, block: b, s, e };
+  hbtn.textContent = 'Highlight';
+  place(r.getBoundingClientRect());
+}
+let selT = 0;
+document.addEventListener('selectionchange', () => { clearTimeout(selT); selT = setTimeout(onSel, 140); });
+tool.addEventListener('pointerdown', ev => { ev.preventDefault(); clearTimeout(hideT); });
+tool.addEventListener('mousedown', ev => ev.preventDefault());
+hbtn.addEventListener('click', () => {
+  if (!pend) return;
+  const b = pend.block;
+  if (pend.add) addRange(b.id, pend.s, pend.e);
+  else HL[b.id] = (HL[b.id] || []).filter(r => !(r[0] <= pend.at && pend.at < r[1]));
+  if (HL[b.id] && !HL[b.id].length) delete HL[b.id];
+  paint(b); save();
+  try { getSelection().removeAllRanges(); } catch (e) {}
+  hideTool(); renderHL();
+});
+document.addEventListener('click', ev => {
+  const m = ev.target.closest && ev.target.closest('mark.hl');
+  if (!m) { if (pend && !pend.add && !tool.contains(ev.target)) hideTool(); return; }
+  const sel = getSelection(); if (sel && !sel.isCollapsed) return;
+  const b = blockOf(m); if (!b) return;
+  pend = { add: false, block: b, mark: m, at: offsetIn(b, m.firstChild || m, 0) };
+  hbtn.textContent = 'Remove highlight';
+  place(m.getBoundingClientRect());
+});
+addEventListener('scroll', () => {
+  if (tool.hidden || !pend) return;
+  if (pend.add) { onSel(); return; }
+  const r = pend.mark && pend.mark.isConnected ? pend.mark.getBoundingClientRect() : null;
+  if (!r || r.bottom < 0 || r.top > innerHeight) hideTool(); else place(r);
+}, { passive: true });
+document.addEventListener('keydown', ev => { if (ev.key === 'Escape' && !tool.hidden) hideTool(); });
+function hlItems() {
+  const out = [];
+  document.querySelectorAll('[data-hl]').forEach(b => (HL[b.id] || []).forEach(([s, e]) => {
+    let pos = 0, t = '', last = null;
+    texts(b).forEach(n => {
+      const L = n.length, a0 = Math.max(s, pos) - pos, b0 = Math.min(e, pos + L) - pos; pos += L;
+      const seg = n.data.slice(a0, b0);
+      if (a0 >= b0 || !seg.trim()) return;
+      const box = n.parentNode.closest('td,th,li,p,h4,figcaption,div');
+      t += (last && box !== last ? ' \u00b7 ' : '') + seg; last = box;
+    });
+    t = t.replace(/\s+/g, ' ').trim(); if (t.length > 160) t = t.slice(0, 157) + '\u2026';
+    out.push({ label: b.dataset.hll || b.id, text: t, id: b.id });
+  }));
+  return out;
+}
+function renderHL() {
+  const ul = document.getElementById('hllist'); if (!ul) return;
+  ul.textContent = '';
+  const hs = hlItems();
+  if (!hs.length) { ul.append(el('li', 'm', 'None. Select any words in a vignette, exhibit or question, then tap Highlight.')); return; }
+  hs.forEach(h => { const li = el('li'); li.append(el('b', null, h.label + ': '), el('mark', 'hl', h.text)); ul.append(li); });
+}
+document.querySelectorAll('[data-hl]').forEach(b => { if (HL[b.id]) paint(b); });
+Object.keys(HL).forEach(id => { if (!document.getElementById(id)) delete HL[id]; });
+document.querySelectorAll('.hlreset').forEach(btn => btn.addEventListener('click', () => {
+  const pre = 'hb-' + btn.dataset.set + '-';
+  Object.keys(HL).filter(id => id.startsWith(pre)).forEach(id => { delete HL[id]; const b = document.getElementById(id); if (b) paint(b); });
+  save(); renderHL();
+}));
+
+/* ---------- case sheet on narrow screens ---------- */
+const wideMQ = matchMedia('(min-width: 1080px)');
+const fab = document.getElementById('casefab'), sheet = document.getElementById('sheet'), shade = document.getElementById('shade');
+const shbody = document.getElementById('shbody'), sheett = document.getElementById('sheett'), sheetx = document.getElementById('sheetx');
+let curSet = null, openSet = null;
+const visQ = new Set(), visC = new Set();
+function updFab() {
+  if (wideMQ.matches || openSet) { fab.hidden = true; return; }
+  const ns = [...visQ].sort((a, b) => a - b);
+  curSet = ns.length ? ns[0] : null;
+  fab.hidden = !curSet || visC.has(curSet);
+  if (curSet) fab.textContent = 'Vignette \u00b7 set ' + curSet;
+}
+if ('IntersectionObserver' in window) {
+  const io = new IntersectionObserver(es => {
+    es.forEach(en => {
+      const n = +en.target.id.split('-')[1], bag = en.target.classList.contains('qcol') ? visQ : visC;
+      if (en.isIntersecting) bag.add(n); else bag.delete(n);
+    });
+    updFab();
+  }, { rootMargin: '-35% 0px -35% 0px' });
+  document.querySelectorAll('.qcol,.ccol').forEach(x => io.observe(x));
+}
+function openSheet(n) {
+  const cin = document.getElementById('cin-' + n), col = document.getElementById('ccol-' + n);
+  col.style.minHeight = col.offsetHeight + 'px';
+  shbody.append(cin); openSet = n;
+  sheett.textContent = document.querySelector('#set-' + n + ' h2').textContent;
+  sheet.hidden = false; shade.hidden = false; fab.hidden = true;
+  document.body.classList.add('noscroll');
+  shbody.scrollTop = 0; sheetx.focus();
+}
+function closeSheet() {
+  if (!openSet) return;
+  const n = openSet, col = document.getElementById('ccol-' + n);
+  col.append(document.getElementById('cin-' + n)); col.style.minHeight = '';
+  openSet = null; sheet.hidden = true; shade.hidden = true;
+  document.body.classList.remove('noscroll');
+  hideTool(); updFab(); if (!fab.hidden) fab.focus();
+}
+fab.addEventListener('click', () => { if (curSet) openSheet(curSet); });
+sheetx.addEventListener('click', closeSheet);
+shade.addEventListener('click', closeSheet);
+document.addEventListener('keydown', ev => { if (ev.key === 'Escape' && openSet) closeSheet(); });
+const onMQ = () => { if (wideMQ.matches) closeSheet(); updFab(); };
+if (wideMQ.addEventListener) wideMQ.addEventListener('change', onMQ); else if (wideMQ.addListener) wideMQ.addListener(onMQ);
+
+syncPicks(); progress(); runTimer();
+if (done()) applySubmitted(false); else renderHL();
+}
+if (hot && hot.ready) { try { hot.ready(go); } catch (e) { go({}); } setTimeout(() => go({}), 1500); } else go({});
+}
+</script>
+</body>
+</html>
