@@ -1357,877 +1357,877 @@ Scenario 2 recovery rate: 60%, from paragraph 3.
 Base spread: 74 bp, from Question 5.
 
 340
-00:21:00.884 --> 00:21:01.695
+00:21:00.884 --> 00:21:01.593
 The rule.
 
 341
-00:21:01.695 --> 00:21:05.837
-Spread ∝ (1 − recovery): from 60% down to 40%.
+00:21:01.593 --> 00:21:06.000
+Spread scales with (1 − recovery): from 60% down to 40%.
 
 342
-00:21:05.837 --> 00:21:08.990
+00:21:06.000 --> 00:21:08.755
 And our numbers are right under it.
 
 343
-00:21:09.610 --> 00:21:10.472
+00:21:09.375 --> 00:21:10.237
 Your turn first.
 
 344
-00:21:10.472 --> 00:21:14.566
+00:21:10.237 --> 00:21:14.332
 Have a go with these numbers, then press play and we will check it together.
 
 345
-00:21:17.686 --> 00:21:19.150
+00:21:17.452 --> 00:21:18.916
 Right, here's how I'd work it.
 
 346
-00:21:19.970 --> 00:21:25.637
+00:21:19.736 --> 00:21:25.403
 First, LGD falls from 60% to 40%, two-thirds of its old size.
 
 347
-00:21:26.257 --> 00:21:30.611
+00:21:26.023 --> 00:21:30.377
 Then, spread ≈ 74 × 2/3 ≈ 49 bp.
 
 348
-00:21:30.611 --> 00:21:35.101
+00:21:30.377 --> 00:21:34.867
 The full calculation gives 49 bp.
 
 349
-00:21:36.271 --> 00:21:37.504
+00:21:36.037 --> 00:21:37.270
 Which one would you pick?
 
 350
-00:21:37.504 --> 00:21:39.133
+00:21:37.270 --> 00:21:38.899
 Let us check each option in turn.
 
 351
-00:21:40.953 --> 00:21:45.085
+00:21:40.719 --> 00:21:44.851
 A is correct because LGD falls from 60% to 40%,
 
 352
-00:21:45.085 --> 00:21:50.800
+00:21:44.851 --> 00:21:50.565
 cutting the expected loss and the spread by about a third: 49 bp.
 
 353
-00:21:51.420 --> 00:21:54.519
+00:21:51.185 --> 00:21:54.285
 B is incorrect because a higher recovery rate lowers
 
 354
-00:21:54.519 --> 00:21:57.380
+00:21:54.285 --> 00:21:57.146
 the loss given default, so the spread must fall.
 
 355
-00:21:58.000 --> 00:22:01.717
+00:21:57.766 --> 00:22:01.483
 C is incorrect because 111 bp moves the spread
 
 356
-00:22:01.717 --> 00:22:05.031
+00:22:01.483 --> 00:22:04.796
 the wrong way, as if recovery had fallen.
 
 357
-00:22:05.651 --> 00:22:06.910
+00:22:05.416 --> 00:22:06.675
 So the answer is A.
 
 358
-00:22:07.530 --> 00:22:10.279
+00:22:07.295 --> 00:22:10.045
 Remember it: Recover more, lose less, spread less.
 
 359
-00:22:10.899 --> 00:22:12.567
+00:22:10.665 --> 00:22:12.333
 Time: 45 seconds.
 
 360
-00:22:13.187 --> 00:22:13.961
+00:22:12.953 --> 00:22:13.727
 Still unsure?
 
 361
-00:22:13.961 --> 00:22:17.833
+00:22:13.727 --> 00:22:17.599
 Rewatch the Credit lesson on valuing a risky bond and its spread.
 
 362
-00:22:19.603 --> 00:22:20.385
+00:22:19.369 --> 00:22:20.151
 Question 8.
 
 363
-00:22:20.385 --> 00:22:23.371
+00:22:20.151 --> 00:22:23.137
 Which of Strachan’s statements is correct?
 
 364
-00:22:23.371 --> 00:22:24.793
+00:22:23.137 --> 00:22:24.558
 A, Statement 1 only.
 
 365
-00:22:24.793 --> 00:22:26.214
+00:22:24.558 --> 00:22:25.980
 B, Statement 2 only.
 
 366
-00:22:26.214 --> 00:22:27.565
+00:22:25.980 --> 00:22:27.331
 C, Both statements.
 
 367
-00:22:28.185 --> 00:22:29.699
+00:22:27.951 --> 00:22:29.464
 So what is it really asking?
 
 368
-00:22:29.699 --> 00:22:32.347
+00:22:29.464 --> 00:22:32.113
 Check both statements against your three spreads.
 
 369
-00:22:32.968 --> 00:22:34.168
+00:22:32.733 --> 00:22:33.934
 Where do we look?
 
 370
-00:22:34.168 --> 00:22:37.064
+00:22:33.934 --> 00:22:36.830
 Paragraphs 5 and 6, and Questions 5 to 7.
 
 371
-00:22:37.684 --> 00:22:39.152
+00:22:37.450 --> 00:22:38.918
 So, the numbers we need.
 
 372
-00:22:39.772 --> 00:22:46.350
+00:22:39.538 --> 00:22:46.115
 Spreads: 74, 148 and 49 bp, from Questions 5 to 7.
 
 373
-00:22:47.520 --> 00:22:48.421
+00:22:47.285 --> 00:22:48.187
 The formula.
 
 374
-00:22:48.421 --> 00:22:50.901
+00:22:48.187 --> 00:22:50.667
 Spread ≈ hazard × (1 − recovery).
 
 375
-00:22:50.901 --> 00:22:53.531
+00:22:50.667 --> 00:22:53.297
 And our numbers are right under it.
 
 376
-00:22:54.151 --> 00:22:55.013
+00:22:53.917 --> 00:22:54.779
 Your turn first.
 
 377
-00:22:55.013 --> 00:22:59.108
+00:22:54.779 --> 00:22:58.874
 Have a go with these numbers, then press play and we will check it together.
 
 378
-00:23:02.228 --> 00:23:03.692
+00:23:01.994 --> 00:23:03.457
 Right, here's how I'd work it.
 
 379
-00:23:04.512 --> 00:23:09.591
+00:23:04.277 --> 00:23:09.357
 First, Statement 1: 74 bp to 148 bp.
 
 380
-00:23:09.591 --> 00:23:10.720
+00:23:09.357 --> 00:23:10.486
 Correct.
 
 381
-00:23:11.340 --> 00:23:17.470
+00:23:11.106 --> 00:23:17.236
 Then, Statement 2: 74 bp to 49 bp, a cut of about a third.
 
 382
-00:23:17.470 --> 00:23:18.315
+00:23:17.236 --> 00:23:18.081
 Correct.
 
 383
-00:23:19.486 --> 00:23:20.719
+00:23:19.251 --> 00:23:20.485
 Which one would you pick?
 
 384
-00:23:20.719 --> 00:23:22.348
+00:23:20.485 --> 00:23:22.113
 Let us check each option in turn.
 
 385
-00:23:24.168 --> 00:23:27.150
+00:23:23.933 --> 00:23:26.915
 A is incorrect because Statement 2 is also correct.
 
 386
-00:23:27.770 --> 00:23:30.854
+00:23:27.535 --> 00:23:30.619
 B is incorrect because Statement 1 is also correct.
 
 387
-00:23:31.474 --> 00:23:37.322
+00:23:31.240 --> 00:23:37.088
 C is correct because the spread is close to hazard × LGD:
 
 388
-00:23:37.322 --> 00:23:42.862
+00:23:37.088 --> 00:23:42.628
 doubling the hazard roughly doubles it (74 to 148 bp),
 
 389
-00:23:42.862 --> 00:23:49.531
+00:23:42.628 --> 00:23:49.297
 and cutting LGD from 60% to 40% cuts it by a third (74 to 49 bp).
 
 390
-00:23:50.151 --> 00:23:51.422
+00:23:49.917 --> 00:23:51.187
 So the answer is C.
 
 391
-00:23:52.042 --> 00:23:56.590
+00:23:51.807 --> 00:23:56.356
 Remember it: Spread ≈ PD × LGD, so it scales with each.
 
 392
-00:23:57.210 --> 00:23:58.519
+00:23:56.976 --> 00:23:58.285
 Time: about a minute.
 
 393
-00:24:00.289 --> 00:24:01.075
+00:24:00.055 --> 00:24:00.841
 That's case 2.
 
 394
-00:24:01.075 --> 00:24:02.929
+00:24:00.841 --> 00:24:02.695
 Check your answers against these.
 
 395
-00:24:03.549 --> 00:24:05.079
+00:24:03.315 --> 00:24:04.844
 Here is what this case trained.
 
 396
-00:24:07.249 --> 00:24:09.101
+00:24:07.014 --> 00:24:08.867
 Case 3: Brightling Pharma.
 
 397
-00:24:09.101 --> 00:24:13.234
+00:24:08.867 --> 00:24:13.000
 Questions 9 to 12, twelve points, 12 minutes at exam pace.
 
 398
-00:24:13.854 --> 00:24:17.667
+00:24:13.620 --> 00:24:17.433
 Same routine: questions first, then the case, 3 minutes a question.
 
 399
-00:24:18.837 --> 00:24:19.950
+00:24:18.603 --> 00:24:19.716
 Brightling Pharma.
 
 400
-00:24:19.950 --> 00:24:25.141
+00:24:19.716 --> 00:24:24.907
 A model value against a market price, two credit spreads, and a buy-or-not decision.
 
 401
-00:24:25.761 --> 00:24:27.112
+00:24:25.527 --> 00:24:26.877
 Read the whole case now.
 
 402
-00:24:27.112 --> 00:24:29.813
+00:24:26.877 --> 00:24:29.579
 Pause the video if you need longer on this page.
 
 403
-00:24:32.483 --> 00:24:33.877
+00:24:32.249 --> 00:24:33.642
 And the four questions.
 
 404
-00:24:33.877 --> 00:24:37.270
+00:24:33.642 --> 00:24:37.035
 Do them now, at exam pace: about 12 minutes for the set.
 
 405
-00:24:38.440 --> 00:24:42.046
+00:24:38.205 --> 00:24:41.812
 Here is the whole case and all four questions on one screen.
 
 406
-00:24:42.046 --> 00:24:44.751
+00:24:41.812 --> 00:24:44.516
 Pause the video now and do them at exam pace.
 
 407
-00:24:44.751 --> 00:24:48.778
+00:24:44.516 --> 00:24:48.543
 Write down your answers, and how sure you are, before you carry on.
 
 408
-00:24:53.398 --> 00:24:53.670
+00:24:53.163 --> 00:24:53.435
 Done?
 
 409
-00:24:53.670 --> 00:24:57.261
+00:24:53.435 --> 00:24:57.027
 Let's go through it together, the way you'd tackle it in the exam.
 
 410
-00:24:58.731 --> 00:25:00.397
+00:24:58.497 --> 00:25:00.162
 Let's read the case together.
 
 411
-00:25:00.397 --> 00:25:04.016
+00:25:00.162 --> 00:25:03.781
 As we go, I'll mark what matters, and which question it is for.
 
 412
-00:25:05.036 --> 00:25:07.786
+00:25:04.801 --> 00:25:07.552
 Paragraph 2: the market price is 100.20.
 
 413
-00:25:07.786 --> 00:25:10.674
+00:25:07.552 --> 00:25:10.439
 Keep that separate from the model’s value.
 
 414
-00:25:11.594 --> 00:25:18.343
+00:25:11.359 --> 00:25:18.109
 Paragraph 3 gives the VND, 103.8269, which saves pricing the bond from scratch.
 
 415
-00:25:19.263 --> 00:25:21.600
+00:25:19.029 --> 00:25:21.366
 Paragraph 4 is for Question 12.
 
 416
-00:25:22.520 --> 00:25:24.179
+00:25:22.286 --> 00:25:23.945
 Paragraph 5: buy or not.
 
 417
-00:25:24.179 --> 00:25:26.599
+00:25:23.945 --> 00:25:26.365
 Price below fair value means cheap.
 
 418
-00:25:27.519 --> 00:25:29.175
+00:25:27.285 --> 00:25:28.941
 That is everything we need.
 
 419
-00:25:29.175 --> 00:25:30.770
+00:25:28.941 --> 00:25:30.536
 Now, question by question.
 
 420
-00:25:32.340 --> 00:25:33.473
+00:25:32.106 --> 00:25:33.239
 Question 9.
 
 421
-00:25:33.473 --> 00:25:42.126
+00:25:33.239 --> 00:25:41.892
 The fair value of the Brightling bond in Trevelyan’s model is closest to: A, 100.20.
 
 422
-00:25:42.126 --> 00:25:43.156
+00:25:41.892 --> 00:25:42.922
 B, 100.43.
 
 423
-00:25:43.156 --> 00:25:44.186
+00:25:42.922 --> 00:25:43.952
 C, 100.57.
 
 424
-00:25:44.806 --> 00:25:46.685
+00:25:44.572 --> 00:25:46.450
 So what is it really asking?
 
 425
-00:25:46.685 --> 00:25:49.435
+00:25:46.450 --> 00:25:49.201
 Two years of expected losses off the VND.
 
 426
-00:25:50.055 --> 00:25:51.124
+00:25:49.821 --> 00:25:50.890
 Where do we look?
 
 427
-00:25:51.124 --> 00:25:55.712
+00:25:50.890 --> 00:25:55.478
 Paragraphs 2 and 3: the bond, the hazard and recovery rates, and the VND.
 
 428
-00:25:56.332 --> 00:25:57.801
+00:25:56.098 --> 00:25:57.566
 So, the numbers we need.
 
 429
-00:25:58.421 --> 00:26:02.367
+00:25:58.186 --> 00:26:02.133
 VND: 103.8269, from paragraph 3.
 
 430
-00:26:02.987 --> 00:26:08.439
+00:26:02.753 --> 00:26:08.205
 Hazard and recovery: 2.50% and 35%, from paragraph 3.
 
 431
-00:26:09.059 --> 00:26:11.898
+00:26:08.825 --> 00:26:11.664
 Risk-free rate: 3.00%, from paragraph 2.
 
 432
-00:26:13.068 --> 00:26:14.443
+00:26:12.834 --> 00:26:14.209
 The formula.
 
 433
-00:26:14.443 --> 00:26:22.352
+00:26:14.209 --> 00:26:22.118
 Fair value = VND − Σ exposure × 0.65 × POD ÷ 1.03 to the power of t .
 
 434
-00:26:22.352 --> 00:26:26.364
+00:26:22.118 --> 00:26:26.130
 And our numbers are right under it.
 
 435
-00:26:26.984 --> 00:26:27.846
+00:26:26.750 --> 00:26:27.612
 Your turn first.
 
 436
-00:26:27.846 --> 00:26:31.941
+00:26:27.612 --> 00:26:31.707
 Have a go with these numbers, then press play and we will check it together.
 
 437
-00:26:35.061 --> 00:26:36.524
+00:26:34.827 --> 00:26:36.290
 Right, here's how I'd work it.
 
 438
-00:26:37.344 --> 00:26:48.364
+00:26:37.110 --> 00:26:48.130
 First, Year 1: exposure = 105 ÷ 1.03 + 5 = 106.9417,
 
 439
-00:26:48.364 --> 00:26:56.205
+00:26:48.130 --> 00:26:55.971
 EL = 106.9417 × 0.65 × 2.50% = 1.7378
 
 440
-00:26:56.825 --> 00:27:08.997
+00:26:56.591 --> 00:27:08.763
 Then, Year 2: exposure 105, EL = 105 × 0.65 × 2.4375% = 1.6636
 
 441
-00:27:09.617 --> 00:27:18.594
+00:27:09.383 --> 00:27:18.360
 And finally, CVA = 1.6872 + 1.5681 = 3.2553.
 
 442
-00:27:18.594 --> 00:27:26.551
+00:27:18.360 --> 00:27:26.316
 Fair value = 103.8269 − 3.2553 = 100.57
 
 443
-00:27:27.721 --> 00:27:28.954
+00:27:27.486 --> 00:27:28.720
 Which one would you pick?
 
 444
-00:27:28.954 --> 00:27:30.583
+00:27:28.720 --> 00:27:30.349
 Let us check each option in turn.
 
 445
-00:27:32.403 --> 00:27:37.155
+00:27:32.169 --> 00:27:36.921
 A is incorrect because 100.20 is the market price, not the model value.
 
 446
-00:27:37.775 --> 00:27:41.331
+00:27:37.541 --> 00:27:41.097
 B is incorrect because it takes off the undiscounted
 
 447
-00:27:41.331 --> 00:27:45.024
+00:27:41.097 --> 00:27:44.790
 expected losses, 3.40, instead of their present value.
 
 448
-00:27:45.644 --> 00:27:55.373
+00:27:45.410 --> 00:27:55.139
 C is correct because the VND of 103.83 less the CVA of 3.26 gives 100.57.
 
 449
-00:27:55.993 --> 00:27:57.263
+00:27:55.759 --> 00:27:57.029
 So the answer is C.
 
 450
-00:27:57.883 --> 00:28:00.303
+00:27:57.649 --> 00:28:00.069
 Remember it: Model first, market second.
 
 451
-00:28:00.303 --> 00:28:01.452
+00:28:00.069 --> 00:28:01.218
 Do not mix them up.
 
 452
-00:28:02.072 --> 00:28:03.498
+00:28:01.838 --> 00:28:03.263
 Time: about 2 minutes.
 
 453
-00:28:05.268 --> 00:28:06.915
+00:28:05.033 --> 00:28:06.680
 Question 10.
 
 454
-00:28:06.915 --> 00:28:16.797
+00:28:06.680 --> 00:28:16.563
 The credit spread implied by Trevelyan’s model is closest to: A, 169 bp.
 
 455
-00:28:16.797 --> 00:28:18.169
+00:28:16.563 --> 00:28:17.935
 B, 189 bp.
 
 456
-00:28:18.169 --> 00:28:19.542
+00:28:17.935 --> 00:28:19.308
 C, 469 bp.
 
 457
-00:28:20.162 --> 00:28:22.014
+00:28:19.928 --> 00:28:21.780
 So what is it really asking?
 
 458
-00:28:22.014 --> 00:28:24.858
+00:28:21.780 --> 00:28:24.624
 Yield at the model fair value, minus 3.00%.
 
 459
-00:28:25.478 --> 00:28:26.578
+00:28:25.244 --> 00:28:26.344
 Where do we look?
 
 460
-00:28:26.578 --> 00:28:30.720
+00:28:26.344 --> 00:28:30.485
 Your fair value from Question 9, the 3.00% curve in paragraph 2.
 
 461
-00:28:31.340 --> 00:28:32.808
+00:28:31.105 --> 00:28:32.574
 So, the numbers we need.
 
 462
-00:28:33.428 --> 00:28:36.906
+00:28:33.194 --> 00:28:36.671
 Fair value: 100.57, from Question 9.
 
 463
-00:28:37.526 --> 00:28:40.365
+00:28:37.291 --> 00:28:40.130
 Risk-free rate: 3.00%, from paragraph 2.
 
 464
-00:28:41.535 --> 00:28:42.493
+00:28:41.300 --> 00:28:42.258
 The formula.
 
 465
-00:28:42.493 --> 00:28:45.606
+00:28:42.258 --> 00:28:45.372
 Spread = YTM at the fair value − 3.00%.
 
 466
-00:28:45.606 --> 00:28:48.400
+00:28:45.372 --> 00:28:48.165
 And our numbers are right under it.
 
 467
-00:28:49.020 --> 00:28:49.882
+00:28:48.785 --> 00:28:49.647
 Your turn first.
 
 468
-00:28:49.882 --> 00:28:53.976
+00:28:49.647 --> 00:28:53.742
 Have a go with these numbers, then press play and we will check it together.
 
 469
-00:28:57.096 --> 00:28:58.560
+00:28:56.862 --> 00:28:58.326
 Right, here's how I'd work it.
 
 470
-00:28:59.380 --> 00:29:09.065
+00:28:59.146 --> 00:29:08.831
 First, N = 2, PMT = 5, FV = 100, PV = −100.5717, CPT I/Y = 4.69%
 
 471
-00:29:09.685 --> 00:29:17.051
+00:29:09.451 --> 00:29:16.816
 Then, spread = 4.69% − 3.00% = 169 bp
 
 472
-00:29:18.221 --> 00:29:19.454
+00:29:17.986 --> 00:29:19.220
 Which one would you pick?
 
 473
-00:29:19.454 --> 00:29:21.083
+00:29:19.220 --> 00:29:20.848
 Let us check each option in turn.
 
 474
-00:29:22.903 --> 00:29:27.748
+00:29:22.668 --> 00:29:27.514
 A is correct because the model fair value of
 
 475
-00:29:27.748 --> 00:29:33.475
+00:29:27.514 --> 00:29:33.240
 100.57 yields 4.69%, 169 bp over the risk-free rate.
 
 476
-00:29:34.095 --> 00:29:37.760
+00:29:33.860 --> 00:29:37.526
 B is incorrect because 189 bp is the spread
 
 477
-00:29:37.760 --> 00:29:41.426
+00:29:37.526 --> 00:29:41.192
 implied by the market price, not the model.
 
 478
-00:29:42.046 --> 00:29:47.763
+00:29:41.812 --> 00:29:47.529
 C is incorrect because 469 bp is the model yield itself.
 
 479
-00:29:48.383 --> 00:29:49.642
+00:29:48.149 --> 00:29:49.408
 So the answer is A.
 
 480
-00:29:50.262 --> 00:29:54.081
+00:29:50.028 --> 00:29:53.847
 Remember it: Same maturity, same currency, risk-free benchmark.
 
 481
-00:29:54.701 --> 00:29:56.010
+00:29:54.467 --> 00:29:55.776
 Time: about a minute.
 
 482
-00:29:57.780 --> 00:29:59.426
+00:29:57.546 --> 00:29:59.192
 Question 11.
 
 483
-00:29:59.426 --> 00:30:09.164
+00:29:59.192 --> 00:30:08.930
 The credit spread implied by the market price is closest to: A, 169 bp.
 
 484
-00:30:09.164 --> 00:30:10.535
+00:30:08.930 --> 00:30:10.301
 B, 189 bp.
 
 485
-00:30:10.535 --> 00:30:11.907
+00:30:10.301 --> 00:30:11.673
 C, 489 bp.
 
 486
-00:30:12.527 --> 00:30:14.338
+00:30:12.293 --> 00:30:14.104
 So what is it really asking?
 
 487
-00:30:14.338 --> 00:30:16.860
+00:30:14.104 --> 00:30:16.626
 Yield at the market price, minus 3.00%.
 
 488
-00:30:17.480 --> 00:30:18.727
+00:30:17.246 --> 00:30:18.493
 Where do we look?
 
 489
-00:30:18.727 --> 00:30:21.147
+00:30:18.493 --> 00:30:20.912
 Paragraph 2: market price 100.20.
 
 490
-00:30:21.767 --> 00:30:23.235
+00:30:21.532 --> 00:30:23.001
 So, the numbers we need.
 
 491
-00:30:23.855 --> 00:30:26.931
+00:30:23.621 --> 00:30:26.697
 Market price: 100.20, from paragraph 2.
 
 492
-00:30:28.101 --> 00:30:29.017
+00:30:27.867 --> 00:30:28.783
 The formula.
 
 493
-00:30:29.017 --> 00:30:32.146
+00:30:28.783 --> 00:30:31.912
 Spread = YTM at the market price − 3.00%.
 
 494
-00:30:32.146 --> 00:30:34.817
+00:30:31.912 --> 00:30:34.583
 And our numbers are right under it.
 
 495
-00:30:35.437 --> 00:30:36.299
+00:30:35.203 --> 00:30:36.065
 Your turn first.
 
 496
-00:30:36.299 --> 00:30:40.394
+00:30:36.065 --> 00:30:40.159
 Have a go with these numbers, then press play and we will check it together.
 
 497
-00:30:43.514 --> 00:30:44.977
+00:30:43.279 --> 00:30:44.743
 Right, here's how I'd work it.
 
 498
-00:30:45.797 --> 00:30:54.827
+00:30:45.563 --> 00:30:54.593
 First, N = 2, PMT = 5, FV = 100, PV = −100.20, CPT I/Y = 4.89%
 
 499
-00:30:55.447 --> 00:31:02.743
+00:30:55.213 --> 00:31:02.509
 Then, spread = 4.89% − 3.00% = 189 bp
 
 500
-00:31:03.913 --> 00:31:05.147
+00:31:03.679 --> 00:31:04.913
 Which one would you pick?
 
 501
-00:31:05.147 --> 00:31:06.775
+00:31:04.913 --> 00:31:06.541
 Let us check each option in turn.
 
 502
-00:31:08.596 --> 00:31:13.432
+00:31:08.361 --> 00:31:13.198
 A is incorrect because 169 bp is the model spread.
 
 503
-00:31:14.052 --> 00:31:19.039
+00:31:13.818 --> 00:31:18.805
 B is correct because the market price of 100.20
 
 504
-00:31:19.039 --> 00:31:23.813
+00:31:18.805 --> 00:31:23.579
 yields 4.89%, 189 bp over the risk-free rate.
 
 505
-00:31:24.433 --> 00:31:30.458
+00:31:24.199 --> 00:31:30.224
 C is incorrect because 489 bp is the market yield, not the spread.
 
 506
-00:31:31.078 --> 00:31:32.382
+00:31:30.844 --> 00:31:32.148
 So the answer is B.
 
 507
-00:31:33.002 --> 00:31:36.944
+00:31:32.768 --> 00:31:36.710
 Remember it: A lower price means a higher yield and a wider spread.
 
 508
-00:31:37.564 --> 00:31:39.232
+00:31:37.330 --> 00:31:38.998
 Time: 45 seconds.
 
 509
-00:31:41.002 --> 00:31:41.779
+00:31:40.768 --> 00:31:41.545
 Question 12.
 
 510
-00:31:41.779 --> 00:31:45.081
+00:31:41.545 --> 00:31:44.847
 Based on her analysis, Trevelyan should most likely
 
 511
-00:31:45.081 --> 00:31:48.513
+00:31:44.847 --> 00:31:48.278
 conclude that the Brightling bond is: A, undervalued,
 
 512
-00:31:48.513 --> 00:31:52.203
+00:31:48.278 --> 00:31:51.969
 because its market price is below the model’s fair value.
 
 513
-00:31:52.203 --> 00:31:56.865
+00:31:51.969 --> 00:31:56.631
 B, overvalued, because the market spread is wider than the model spread.
 
 514
-00:31:56.865 --> 00:32:01.333
+00:31:56.631 --> 00:32:01.098
 C, fairly valued, because the two spreads are within 50 basis points.
 
 515
-00:32:01.953 --> 00:32:03.507
+00:32:01.718 --> 00:32:03.273
 So what is it really asking?
 
 516
-00:32:03.507 --> 00:32:06.172
+00:32:03.273 --> 00:32:05.937
 Compare price with value, or spread with spread.
 
 517
-00:32:06.792 --> 00:32:07.981
+00:32:06.557 --> 00:32:07.746
 Where do we look?
 
 518
-00:32:07.981 --> 00:32:09.240
+00:32:07.746 --> 00:32:09.005
 Questions 9 to 11.
 
 519
-00:32:09.860 --> 00:32:11.328
+00:32:09.625 --> 00:32:11.094
 So, the numbers we need.
 
 520
-00:32:11.948 --> 00:32:19.526
+00:32:11.714 --> 00:32:19.291
 Market price vs fair value: 100.20 vs 100.57, from Questions 9 and 11.
 
 521
-00:32:20.696 --> 00:32:21.245
+00:32:20.461 --> 00:32:21.011
 The rule.
 
 522
-00:32:21.245 --> 00:32:22.772
+00:32:21.011 --> 00:32:22.538
 Price below value: cheap.
 
 523
-00:32:22.772 --> 00:32:24.360
+00:32:22.538 --> 00:32:24.126
 Spread above model: cheap.
 
 524
-00:32:24.360 --> 00:32:26.497
+00:32:24.126 --> 00:32:26.263
 And our numbers are right under it.
 
 525
-00:32:27.117 --> 00:32:27.979
+00:32:26.883 --> 00:32:27.745
 Your turn first.
 
 526
-00:32:27.979 --> 00:32:32.074
+00:32:27.745 --> 00:32:31.840
 Have a go with these numbers, then press play and we will check it together.
 
 527
-00:32:35.194 --> 00:32:36.657
+00:32:34.960 --> 00:32:36.423
 Right, here's how I'd work it.
 
 528
-00:32:37.477 --> 00:32:42.704
+00:32:37.243 --> 00:32:42.470
 First, market price 100.20 < fair value 100.57.
 
 529
-00:32:43.324 --> 00:32:48.968
+00:32:43.090 --> 00:32:48.734
 Then, equivalently, the market spread (189 bp) is wider than the
 
 530
-00:32:48.968 --> 00:32:54.435
+00:32:48.734 --> 00:32:54.201
 model spread (169 bp): the market pays more for the same risk.
 
 531
-00:32:54.435 --> 00:32:55.493
+00:32:54.201 --> 00:32:55.259
 Undervalued.
 
 532
-00:32:56.663 --> 00:32:57.897
+00:32:56.429 --> 00:32:57.663
 Which one would you pick?
 
 533
-00:32:57.897 --> 00:32:59.525
+00:32:57.663 --> 00:32:59.291
 Let us check each option in turn.
 
 534
-00:33:01.345 --> 00:33:06.183
+00:33:01.111 --> 00:33:05.949
 A is correct because the market price is below the fair value of 100.57,
 
 535
-00:33:06.183 --> 00:33:10.147
+00:33:05.949 --> 00:33:09.913
 so the market is offering more spread than the model needs.
 
 536
-00:33:10.767 --> 00:33:14.860
+00:33:10.533 --> 00:33:14.626
 B is incorrect because a wider market spread means a lower price,
 
 537
-00:33:14.860 --> 00:33:17.504
+00:33:14.626 --> 00:33:17.270
 which makes the bond cheap, not expensive.
 
 538
-00:33:18.124 --> 00:33:21.670
+00:33:17.890 --> 00:33:21.436
 C is incorrect because a 20 bp gap is a real
 
 539
-00:33:21.670 --> 00:33:25.539
+00:33:21.436 --> 00:33:25.305
 difference in value, and there is no 50 bp rule.
 
 540
-00:33:26.159 --> 00:33:27.418
+00:33:25.925 --> 00:33:27.184
 So the answer is A.
 
 541
-00:33:28.038 --> 00:33:30.222
+00:33:27.804 --> 00:33:29.987
 Remember it: Price below value: cheap.
 
 542
-00:33:30.222 --> 00:33:31.716
+00:33:29.987 --> 00:33:31.482
 Spread above model: cheap.
 
 543
-00:33:32.336 --> 00:33:33.714
+00:33:32.102 --> 00:33:33.480
 Time: 20 seconds.
 
 544
-00:33:34.334 --> 00:33:35.108
+00:33:34.100 --> 00:33:34.874
 Still unsure?
 
 545
-00:33:35.108 --> 00:33:38.980
+00:33:34.874 --> 00:33:38.746
 Rewatch the Credit lesson on valuing a risky bond and its spread.
 
 546
-00:33:40.750 --> 00:33:41.549
+00:33:40.516 --> 00:33:41.315
 That's case 3.
 
 547
-00:33:41.549 --> 00:33:43.433
+00:33:41.315 --> 00:33:43.199
 Check your answers against these.
 
 548
-00:33:44.053 --> 00:33:45.582
+00:33:43.819 --> 00:33:45.348
 Here is what this case trained.
 
 549
-00:33:47.752 --> 00:33:49.461
+00:33:47.518 --> 00:33:49.226
 Fair value = VND − CVA.
 
 550
-00:33:49.461 --> 00:33:53.174
+00:33:49.226 --> 00:33:52.940
 Then read the spread from the yield at that price,
 
 551
-00:33:53.174 --> 00:33:56.220
+00:33:52.940 --> 00:33:55.986
 against the same-maturity risk-free rate.
 
 552
-00:33:56.840 --> 00:33:58.892
+00:33:56.606 --> 00:33:58.657
 Value at t means standing at t.
 
 553
-00:33:58.892 --> 00:34:02.267
+00:33:58.657 --> 00:34:02.033
 Exposures on a sloping curve use the forward rates.
 
 554
-00:34:02.887 --> 00:34:06.009
+00:34:02.653 --> 00:34:05.775
 Spread ≈ PD × LGD, so it scales with each.
 
 555
-00:34:06.009 --> 00:34:10.766
+00:34:05.775 --> 00:34:10.532
 Double the hazard, double the spread; recover more, spread less.
 
 556
-00:34:11.386 --> 00:34:12.861
+00:34:11.152 --> 00:34:12.627
 Price below value: cheap.
 
 557
-00:34:12.861 --> 00:34:14.394
+00:34:12.627 --> 00:34:14.160
 Spread above model: cheap.
 
 558
-00:34:15.014 --> 00:34:18.813
+00:34:14.780 --> 00:34:18.579
 Next: LOS 6, interpreting changes in a credit spread.
